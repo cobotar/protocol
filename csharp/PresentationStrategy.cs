@@ -502,7 +502,11 @@ namespace Messages.AR.V1 {
     private string defaultFeedbackDefinitionId_;
     /// <summary>
     /// Default implementation created by reconciliation when the role has no
-    /// compatible explicit binding.
+    /// compatible explicit binding. It names an ACTIVE definition whose
+    /// generation isn't AUTHOR_ONLY, and is created as DefinitionGeneration says:
+    /// its context inputs mirror the config's input slots, a robot definition is
+    /// linked to the config's robot slot, and a definition that needs a frame is
+    /// anchored to `&lt;environment>` (cobotar/protocol#8).
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

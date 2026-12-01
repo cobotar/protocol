@@ -5,6 +5,7 @@ import "ar/v1/execution_contract.proto";
 import "ar/v1/feedback.proto";
 import "ar/v1/feedback_capability.proto";
 import "ar/v1/feedback_features.proto";
+import "ar/v1/generation.proto";
 import "buf/validate/validate.proto";
 import "common/v1/catalog_status.proto";
 import "common/v1/property.proto";
@@ -40,6 +41,11 @@ enum FeedbackGroup {
 }
 
 message FeedbackDefinition {
+  option (buf.validate.message).cel = {
+    id: "feedback_definition.context_inputs.reference_string_properties"
+    message: "a context input must name a STRING property template of the definition"
+    expression: "this.context_inputs.all(input, this.properties.exists(property, property.key == input.property_key && property.type == 5))"
+  };
   option (buf.validate.message).cel = {
     id: "feedback_definition.status_issue"
     message: "status_issue names the issue that keeps the definition from active: required unless the status is ACTIVE, and empty for ACTIVE"
@@ -107,6 +113,18 @@ message FeedbackDefinition {
   }]; // Assistance semantics
   ExecutionContract execution = 13 [(buf.validate.field).required = true];
   repeated resources.v1.ConsumerResourceRequirement resource_requirements = 14;
+  // Whether an instance can be generated, as a presentation strategy role's default (cobotar/protocol#8).
+  DefinitionGeneration generation = 16 [
+    (buf.validate.field).required = true,
+    (buf.validate.field).enum.defined_only = true
+  ];
+  // The properties that take a context of the AR config, e.g. a task run ID, which generated content mirrors from
+  // the config's input slots.
+  repeated ContextInput context_inputs = 17 [(buf.validate.field).cel = {
+    id: "feedback_definition.context_inputs.unique_property_keys"
+    message: "a property can be a context input only once"
+    expression: "this.map(input, input.property_key).unique()"
+  }];
 }
 
 // The catalog service additionally enforces that revisions sharing a key also

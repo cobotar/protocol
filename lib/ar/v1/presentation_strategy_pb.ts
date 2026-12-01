@@ -90,7 +90,11 @@ export type PresentationRole = Message<"ar.v1.PresentationRole"> & {
 
   /**
    * Default implementation created by reconciliation when the role has no
-   * compatible explicit binding.
+   * compatible explicit binding. It names an ACTIVE definition whose
+   * generation isn't AUTHOR_ONLY, and is created as DefinitionGeneration says:
+   * its context inputs mirror the config's input slots, a robot definition is
+   * linked to the config's robot slot, and a definition that needs a frame is
+   * anchored to `<environment>` (cobotar/protocol#8).
    *
    * @generated from field: optional string default_feedback_definition_id = 5;
    */

@@ -98,8 +98,13 @@ type ActionDefinition struct {
 	Properties           []*v1.PropertyTemplate             `protobuf:"bytes,10,rep,name=properties,proto3" json:"properties,omitempty"`
 	Execution            *ExecutionContract                 `protobuf:"bytes,13,opt,name=execution,proto3" json:"execution,omitempty"`
 	ResourceRequirements []*v11.ConsumerResourceRequirement `protobuf:"bytes,14,rep,name=resource_requirements,json=resourceRequirements,proto3" json:"resource_requirements,omitempty"`
-	unknownFields        protoimpl.UnknownFields
-	sizeCache            protoimpl.SizeCache
+	// Whether an instance can be generated, as a presentation strategy role's default (cobotar/protocol#8).
+	Generation DefinitionGeneration `protobuf:"varint,16,opt,name=generation,proto3,enum=ar.v1.DefinitionGeneration" json:"generation,omitempty"`
+	// The properties that take a context of the AR config, e.g. a task run ID, which generated content mirrors from
+	// the config's input slots.
+	ContextInputs []*ContextInput `protobuf:"bytes,17,rep,name=context_inputs,json=contextInputs,proto3" json:"context_inputs,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
 }
 
 func (x *ActionDefinition) Reset() {
@@ -223,6 +228,20 @@ func (x *ActionDefinition) GetResourceRequirements() []*v11.ConsumerResourceRequ
 	return nil
 }
 
+func (x *ActionDefinition) GetGeneration() DefinitionGeneration {
+	if x != nil {
+		return x.Generation
+	}
+	return DefinitionGeneration_DEFINITION_GENERATION_UNSPECIFIED
+}
+
+func (x *ActionDefinition) GetContextInputs() []*ContextInput {
+	if x != nil {
+		return x.ContextInputs
+	}
+	return nil
+}
+
 // The catalog service additionally enforces that revisions sharing a key also
 // share a type, and that at most one revision per key/type is ACTIVE or
 // EXPERIMENTAL.
@@ -274,7 +293,7 @@ var File_ar_v1_action_definition_proto protoreflect.FileDescriptor
 
 const file_ar_v1_action_definition_proto_rawDesc = "" +
 	"\n" +
-	"\x1dar/v1/action_definition.proto\x12\x05ar.v1\x1a\x12ar/v1/action.proto\x1a\x1ear/v1/execution_contract.proto\x1a\x1bbuf/validate/validate.proto\x1a\x1ecommon/v1/catalog_status.proto\x1a\x18common/v1/property.proto\x1a'resources/v1/resource_requirement.proto\x1a+validation/v1/predefined_string_rules.proto\"\xf5\x11\n" +
+	"\x1dar/v1/action_definition.proto\x12\x05ar.v1\x1a\x12ar/v1/action.proto\x1a\x1ear/v1/execution_contract.proto\x1a\x16ar/v1/generation.proto\x1a\x1bbuf/validate/validate.proto\x1a\x1ecommon/v1/catalog_status.proto\x1a\x18common/v1/property.proto\x1a'resources/v1/resource_requirement.proto\x1a+validation/v1/predefined_string_rules.proto\"\x9e\x16\n" +
 	"\x10ActionDefinition\x12\x1c\n" +
 	"\x02id\x18\x01 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xe8\xf3\x04\x01R\x02id\x12\x1e\n" +
 	"\x03key\x18\x02 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xe0\xf3\x04\x01R\x03key\x12\x1d\n" +
@@ -292,7 +311,13 @@ const file_ar_v1_action_definition_proto_rawDesc = "" +
 	"(action_definition.properties.unique_keys\x12%property template keys must be unique\x1a)this.map(property, property.key).unique()R\n" +
 	"properties\x12>\n" +
 	"\texecution\x18\r \x01(\v2\x18.ar.v1.ExecutionContractB\x06\xbaH\x03\xc8\x01\x01R\texecution\x12^\n" +
-	"\x15resource_requirements\x18\x0e \x03(\v2).resources.v1.ConsumerResourceRequirementR\x14resourceRequirements:\xe1\v\xbaH\xdd\v\x1a\xe5\x01\n" +
+	"\x15resource_requirements\x18\x0e \x03(\v2).resources.v1.ConsumerResourceRequirementR\x14resourceRequirements\x12H\n" +
+	"\n" +
+	"generation\x18\x10 \x01(\x0e2\x1b.ar.v1.DefinitionGenerationB\v\xbaH\b\xc8\x01\x01\x82\x01\x02\x10\x01R\n" +
+	"generation\x12\xd7\x01\n" +
+	"\x0econtext_inputs\x18\x11 \x03(\v2\x13.ar.v1.ContextInputB\x9a\x01\xbaH\x96\x01\xba\x01\x92\x01\n" +
+	"5action_definition.context_inputs.unique_property_keys\x12+a property can be a context input only once\x1a,this.map(input, input.property_key).unique()R\rcontextInputs:\xe6\r\xbaH\xe2\r\x1a\x82\x02\n" +
+	"<action_definition.context_inputs.reference_string_properties\x12Fa context input must name a STRING property template of the definition\x1azthis.context_inputs.all(input, this.properties.exists(property, property.key == input.property_key && property.type == 5))\x1a\xe5\x01\n" +
 	"\x1eaction_definition.status_issue\x12~status_issue names the issue that keeps the definition from active: required unless the status is ACTIVE, and empty for ACTIVE\x1aCthis.status == 0 || (this.status == 1) == (this.status_issue == '')\x1a\xb4\x06\n" +
 	"Eaction_definition.resource_requirements.reference_resource_properties\x12Rresource requirements must reference a compatible ROBOT or ASSET property template\x1a\x96\x05this.resource_requirements.all(requirement, this.properties.exists(property, property.key == requirement.resource_property_key && ((property.type == 10 && !has(requirement.requirement.asset_type) && (!has(requirement.requirement.command) || has(requirement.requirement.command.robot_command)) && (!has(requirement.requirement.telemetry) || has(requirement.requirement.telemetry.robot_telemetry))) || (property.type == 14 && !has(requirement.requirement.plan) && (!has(requirement.requirement.command) || has(requirement.requirement.command.asset_command)) && (!has(requirement.requirement.telemetry) || has(requirement.requirement.telemetry.asset_telemetry))))))\x1a\xbb\x03\n" +
 	"Aaction_definition.signal_requirements.reference_signal_properties\x12Isignal id property keys must reference a STRING or ENUM property template\x1a\xaa\x02this.resource_requirements.all(requirement, !has(requirement.requirement.signal) || !has(requirement.requirement.signal.signal_id_property_key) || this.properties.exists(property, property.key == requirement.requirement.signal.signal_id_property_key && (property.type == 5 || property.type == 11)))J\x04\b\v\x10\fJ\x04\b\f\x10\r\"\xbb\x03\n" +
@@ -330,6 +355,8 @@ var file_ar_v1_action_definition_proto_goTypes = []any{
 	(*v1.PropertyTemplate)(nil),             // 5: common.v1.PropertyTemplate
 	(*ExecutionContract)(nil),               // 6: ar.v1.ExecutionContract
 	(*v11.ConsumerResourceRequirement)(nil), // 7: resources.v1.ConsumerResourceRequirement
+	(DefinitionGeneration)(0),               // 8: ar.v1.DefinitionGeneration
+	(*ContextInput)(nil),                    // 9: ar.v1.ContextInput
 }
 var file_ar_v1_action_definition_proto_depIdxs = []int32{
 	3, // 0: ar.v1.ActionDefinition.type:type_name -> ar.v1.ActionType
@@ -338,12 +365,14 @@ var file_ar_v1_action_definition_proto_depIdxs = []int32{
 	5, // 3: ar.v1.ActionDefinition.properties:type_name -> common.v1.PropertyTemplate
 	6, // 4: ar.v1.ActionDefinition.execution:type_name -> ar.v1.ExecutionContract
 	7, // 5: ar.v1.ActionDefinition.resource_requirements:type_name -> resources.v1.ConsumerResourceRequirement
-	1, // 6: ar.v1.ActionDefinitions.items:type_name -> ar.v1.ActionDefinition
-	7, // [7:7] is the sub-list for method output_type
-	7, // [7:7] is the sub-list for method input_type
-	7, // [7:7] is the sub-list for extension type_name
-	7, // [7:7] is the sub-list for extension extendee
-	0, // [0:7] is the sub-list for field type_name
+	8, // 6: ar.v1.ActionDefinition.generation:type_name -> ar.v1.DefinitionGeneration
+	9, // 7: ar.v1.ActionDefinition.context_inputs:type_name -> ar.v1.ContextInput
+	1, // 8: ar.v1.ActionDefinitions.items:type_name -> ar.v1.ActionDefinition
+	9, // [9:9] is the sub-list for method output_type
+	9, // [9:9] is the sub-list for method input_type
+	9, // [9:9] is the sub-list for extension type_name
+	9, // [9:9] is the sub-list for extension extendee
+	0, // [0:9] is the sub-list for field type_name
 }
 
 func init() { file_ar_v1_action_definition_proto_init() }
@@ -353,6 +382,7 @@ func file_ar_v1_action_definition_proto_init() {
 	}
 	file_ar_v1_action_proto_init()
 	file_ar_v1_execution_contract_proto_init()
+	file_ar_v1_generation_proto_init()
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{

@@ -1,0 +1,56 @@
+syntax = "proto3";
+package ar.v1;
+
+import "ar/v1/input_slot.proto";
+import "buf/validate/validate.proto";
+import "validation/v1/predefined_string_rules.proto";
+
+option csharp_namespace = "Messages.AR.V1";
+option go_package = "github.com/cobotar/protocol/v2/messages/ar/v1";
+
+// DefinitionGeneration says whether an instance of a feedback or action definition can be generated: created without
+// an author, as the default implementation of a presentation strategy role (PresentationRole) (cobotar/protocol#8).
+//
+// Generated content gets only what the backend can derive from the AR config:
+//  - each of its context inputs (ContextInput) mirrors the config's first input slot of that context type;
+//  - a definition that takes a robot (a ROBOT property with the key "robot") is linked to the config's robot slot;
+//  - a definition that needs a frame (ExecutionContract.require_frame) is anchored to `<environment>`, the station or
+//    cell the config is bound to, at a position the definition chooses so that generated panels don't overlap; a
+//    panel faces the user and can be moved and pinned (its "face_user" and "moveable" properties);
+//  - every other property keeps its default.
+//
+// A role whose default is AUTHOR_ONLY is refused, and so is generated content that the config can't wire: a robot
+// definition in a config without exactly one robot slot.
+enum DefinitionGeneration {
+  DEFINITION_GENERATION_UNSPECIFIED = 0;
+
+  // Generated content works from its context alone, e.g. Instruction, Target ghost or Complete task.
+  DEFINITION_GENERATION_AUTO = 1;
+
+  // Generated content works, but shows something only when its task carries the data it needs, and nothing for
+  // other tasks. E.g. snap guides from the task's insertion or approach offset (which recipe generation takes from
+  // the assembly node's hints in the CAD export), a tolerance zone or pose validator from its orientation constraint,
+  // or a torque confirmation from its tool-feedback validation and the part's default torque.
+  DEFINITION_GENERATION_AUTO_WITH_TASK_DATA = 2;
+
+  // Needs an author: content of its own (a text, an icon, a place, a zone), a resource the context doesn't give (a
+  // camera, a robot signal), or data no export carries (contact surfaces). It can't be a role's default.
+  DEFINITION_GENERATION_AUTHOR_ONLY = 3;
+}
+
+// A property of a feedback or action definition that takes a context of the AR config, e.g. a task run ID.
+// Generated content mirrors it from the config's first input slot of that context type
+// (ARInputSlotMessage.generated_property_id); without such a slot it stays at its default. An author may wire it the
+// same way, or to anything else.
+message ContextInput {
+  // The key of a STRING property template of the definition.
+  string property_key = 1 [
+    (buf.validate.field).required = true,
+    (buf.validate.field).string.(validation.v1.key_component) = true
+  ];
+
+  ARContextSlotType context = 2 [
+    (buf.validate.field).required = true,
+    (buf.validate.field).enum.defined_only = true
+  ];
+}

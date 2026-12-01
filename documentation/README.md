@@ -114,6 +114,71 @@
 - [ar/v1/execution_contract.proto](#ar_v1_execution_contract-proto)
     - [ExecutionContract](#ar-v1-ExecutionContract)
 
+- [common/v1/signal.proto](#common_v1_signal-proto)
+    - [SignalCatalog](#common-v1-SignalCatalog)
+    - [SignalDefinition](#common-v1-SignalDefinition)
+
+    - [SignalDataType](#common-v1-SignalDataType)
+    - [SignalSemantic](#common-v1-SignalSemantic)
+
+- [resources/v1/asset_adapter.proto](#resources_v1_asset_adapter-proto)
+    - [AssetAdapterCommandCapability](#resources-v1-AssetAdapterCommandCapability)
+    - [AssetAdapterInfoMessage](#resources-v1-AssetAdapterInfoMessage)
+    - [AssetAdapterTelemetryCapability](#resources-v1-AssetAdapterTelemetryCapability)
+    - [AssetControllerIdentity](#resources-v1-AssetControllerIdentity)
+
+    - [AssetAdapterCommandType](#resources-v1-AssetAdapterCommandType)
+    - [AssetAdapterTelemetryType](#resources-v1-AssetAdapterTelemetryType)
+
+- [resources/v1/asset_definition.proto](#resources_v1_asset_definition-proto)
+    - [AssetDefinition](#resources-v1-AssetDefinition)
+    - [AssetDefinitions](#resources-v1-AssetDefinitions)
+    - [VisionCapability](#resources-v1-VisionCapability)
+
+    - [AssetType](#resources-v1-AssetType)
+    - [ValidationMode](#resources-v1-ValidationMode)
+
+- [robot/v1/robot_adapter.proto](#robot_v1_robot_adapter-proto)
+    - [RobotAdapterCommandCapability](#robot-v1-RobotAdapterCommandCapability)
+    - [RobotAdapterInfoMessage](#robot-v1-RobotAdapterInfoMessage)
+    - [RobotAdapterPlanCapability](#robot-v1-RobotAdapterPlanCapability)
+    - [RobotAdapterTelemetryCapability](#robot-v1-RobotAdapterTelemetryCapability)
+    - [RobotControllerIdentity](#robot-v1-RobotControllerIdentity)
+
+    - [RobotAdapterCommandType](#robot-v1-RobotAdapterCommandType)
+    - [RobotAdapterPlanType](#robot-v1-RobotAdapterPlanType)
+    - [RobotAdapterTelemetryType](#robot-v1-RobotAdapterTelemetryType)
+
+- [resources/v1/resource_requirement.proto](#resources_v1_resource_requirement-proto)
+    - [ConsumerResourceRequirement](#resources-v1-ConsumerResourceRequirement)
+    - [ResourceAssetTypeRequirement](#resources-v1-ResourceAssetTypeRequirement)
+    - [ResourceCommandRequirement](#resources-v1-ResourceCommandRequirement)
+    - [ResourcePlanRequirement](#resources-v1-ResourcePlanRequirement)
+    - [ResourceRequirement](#resources-v1-ResourceRequirement)
+    - [ResourceRequirements](#resources-v1-ResourceRequirements)
+    - [ResourceSignalRequirement](#resources-v1-ResourceSignalRequirement)
+    - [ResourceTelemetryRequirement](#resources-v1-ResourceTelemetryRequirement)
+
+    - [ResourceRequirementLevel](#resources-v1-ResourceRequirementLevel)
+
+- [ar/v1/input_slot.proto](#ar_v1_input_slot-proto)
+    - [ARActorSelector](#ar-v1-ARActorSelector)
+    - [ARInputSlotAddMessage](#ar-v1-ARInputSlotAddMessage)
+    - [ARInputSlotDeleteMessage](#ar-v1-ARInputSlotDeleteMessage)
+    - [ARInputSlotMessage](#ar-v1-ARInputSlotMessage)
+    - [ARInputSlotMessages](#ar-v1-ARInputSlotMessages)
+    - [ARInputSlotUpdateMessage](#ar-v1-ARInputSlotUpdateMessage)
+    - [ARRunContextSelector](#ar-v1-ARRunContextSelector)
+
+    - [ARContextSlotType](#ar-v1-ARContextSlotType)
+    - [ARResourceSlotType](#ar-v1-ARResourceSlotType)
+    - [ARRunSelection](#ar-v1-ARRunSelection)
+
+- [ar/v1/generation.proto](#ar_v1_generation-proto)
+    - [ContextInput](#ar-v1-ContextInput)
+
+    - [DefinitionGeneration](#ar-v1-DefinitionGeneration)
+
 - [common/v1/catalog_status.proto](#common_v1_catalog_status-proto)
     - [CatalogStatus](#common-v1-CatalogStatus)
 
@@ -162,53 +227,6 @@
     - [PropertySemanticRole](#common-v1-PropertySemanticRole)
     - [PropertyType](#common-v1-PropertyType)
 
-- [common/v1/signal.proto](#common_v1_signal-proto)
-    - [SignalCatalog](#common-v1-SignalCatalog)
-    - [SignalDefinition](#common-v1-SignalDefinition)
-
-    - [SignalDataType](#common-v1-SignalDataType)
-    - [SignalSemantic](#common-v1-SignalSemantic)
-
-- [resources/v1/asset_adapter.proto](#resources_v1_asset_adapter-proto)
-    - [AssetAdapterCommandCapability](#resources-v1-AssetAdapterCommandCapability)
-    - [AssetAdapterInfoMessage](#resources-v1-AssetAdapterInfoMessage)
-    - [AssetAdapterTelemetryCapability](#resources-v1-AssetAdapterTelemetryCapability)
-    - [AssetControllerIdentity](#resources-v1-AssetControllerIdentity)
-
-    - [AssetAdapterCommandType](#resources-v1-AssetAdapterCommandType)
-    - [AssetAdapterTelemetryType](#resources-v1-AssetAdapterTelemetryType)
-
-- [resources/v1/asset_definition.proto](#resources_v1_asset_definition-proto)
-    - [AssetDefinition](#resources-v1-AssetDefinition)
-    - [AssetDefinitions](#resources-v1-AssetDefinitions)
-    - [VisionCapability](#resources-v1-VisionCapability)
-
-    - [AssetType](#resources-v1-AssetType)
-    - [ValidationMode](#resources-v1-ValidationMode)
-
-- [robot/v1/robot_adapter.proto](#robot_v1_robot_adapter-proto)
-    - [RobotAdapterCommandCapability](#robot-v1-RobotAdapterCommandCapability)
-    - [RobotAdapterInfoMessage](#robot-v1-RobotAdapterInfoMessage)
-    - [RobotAdapterPlanCapability](#robot-v1-RobotAdapterPlanCapability)
-    - [RobotAdapterTelemetryCapability](#robot-v1-RobotAdapterTelemetryCapability)
-    - [RobotControllerIdentity](#robot-v1-RobotControllerIdentity)
-
-    - [RobotAdapterCommandType](#robot-v1-RobotAdapterCommandType)
-    - [RobotAdapterPlanType](#robot-v1-RobotAdapterPlanType)
-    - [RobotAdapterTelemetryType](#robot-v1-RobotAdapterTelemetryType)
-
-- [resources/v1/resource_requirement.proto](#resources_v1_resource_requirement-proto)
-    - [ConsumerResourceRequirement](#resources-v1-ConsumerResourceRequirement)
-    - [ResourceAssetTypeRequirement](#resources-v1-ResourceAssetTypeRequirement)
-    - [ResourceCommandRequirement](#resources-v1-ResourceCommandRequirement)
-    - [ResourcePlanRequirement](#resources-v1-ResourcePlanRequirement)
-    - [ResourceRequirement](#resources-v1-ResourceRequirement)
-    - [ResourceRequirements](#resources-v1-ResourceRequirements)
-    - [ResourceSignalRequirement](#resources-v1-ResourceSignalRequirement)
-    - [ResourceTelemetryRequirement](#resources-v1-ResourceTelemetryRequirement)
-
-    - [ResourceRequirementLevel](#resources-v1-ResourceRequirementLevel)
-
 - [ar/v1/action_definition.proto](#ar_v1_action_definition-proto)
     - [ActionDefinition](#ar-v1-ActionDefinition)
     - [ActionDefinitions](#ar-v1-ActionDefinitions)
@@ -229,19 +247,6 @@
     - [ARBindingCandidatesRequest](#ar-v1-ARBindingCandidatesRequest)
     - [ARBindingCandidatesResponse](#ar-v1-ARBindingCandidatesResponse)
     - [ARResourceRequirementUsage](#ar-v1-ARResourceRequirementUsage)
-
-- [ar/v1/input_slot.proto](#ar_v1_input_slot-proto)
-    - [ARActorSelector](#ar-v1-ARActorSelector)
-    - [ARInputSlotAddMessage](#ar-v1-ARInputSlotAddMessage)
-    - [ARInputSlotDeleteMessage](#ar-v1-ARInputSlotDeleteMessage)
-    - [ARInputSlotMessage](#ar-v1-ARInputSlotMessage)
-    - [ARInputSlotMessages](#ar-v1-ARInputSlotMessages)
-    - [ARInputSlotUpdateMessage](#ar-v1-ARInputSlotUpdateMessage)
-    - [ARRunContextSelector](#ar-v1-ARRunContextSelector)
-
-    - [ARContextSlotType](#ar-v1-ARContextSlotType)
-    - [ARResourceSlotType](#ar-v1-ARResourceSlotType)
-    - [ARRunSelection](#ar-v1-ARRunSelection)
 
 - [ar/v1/presentation_binding.proto](#ar_v1_presentation_binding-proto)
     - [PresentationBinding](#ar-v1-PresentationBinding)
@@ -1726,6 +1731,968 @@ to execute or render a built-in definition.
 
 
 
+<a name="common_v1_signal-proto"></a>
+<p align="right"><a href="#top">Top</a></p>
+
+## common/v1/signal.proto
+
+
+
+<a name="common-v1-SignalCatalog"></a>
+
+### SignalCatalog
+SignalCatalog contains the effective signals exposed by one resource instance.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| resource_id | [string](#string) |  |  |
+| signals | [SignalDefinition](#common-v1-SignalDefinition) | repeated |  |
+
+
+
+
+
+
+<a name="common-v1-SignalDefinition"></a>
+
+### SignalDefinition
+SignalDefinition describes one stable, adapter-facing signal independently
+of the transport or controller register that implements it.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| signal_id | [string](#string) |  |  |
+| name | [string](#string) |  |  |
+| data_type | [SignalDataType](#common-v1-SignalDataType) |  |  |
+| readable | [bool](#bool) |  |  |
+| writable | [bool](#bool) |  |  |
+| semantic | [SignalSemantic](#common-v1-SignalSemantic) |  |  |
+
+
+
+
+
+
+
+
+<a name="common-v1-SignalDataType"></a>
+
+### SignalDataType
+SignalDataType is the value type exposed by a readable or writable signal.
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| SIGNAL_DATA_TYPE_UNSPECIFIED | 0 |  |
+| SIGNAL_DATA_TYPE_BOOL | 1 |  |
+| SIGNAL_DATA_TYPE_INT32 | 2 |  |
+| SIGNAL_DATA_TYPE_DOUBLE | 3 |  |
+| SIGNAL_DATA_TYPE_STRING | 4 |  |
+
+
+
+<a name="common-v1-SignalSemantic"></a>
+
+### SignalSemantic
+SignalSemantic gives common resource signals a stable meaning independent of
+the adapter-specific signal id. Unspecified is valid for non-standard signals.
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| SIGNAL_SEMANTIC_UNSPECIFIED | 0 |  |
+| SIGNAL_SEMANTIC_ASSET_CAMERA_ACTIVE | 10 | Camera state formerly exposed as &#34;active&#34; and &#34;error_detected&#34; properties. |
+| SIGNAL_SEMANTIC_ASSET_CAMERA_ERROR_DETECTED | 11 |  |
+| SIGNAL_SEMANTIC_ASSET_LIGHT_RED | 20 | Stack-light outputs formerly exposed as &#34;red&#34;, &#34;yellow&#34;, and &#34;green&#34; properties. |
+| SIGNAL_SEMANTIC_ASSET_LIGHT_YELLOW | 21 |  |
+| SIGNAL_SEMANTIC_ASSET_LIGHT_GREEN | 22 |  |
+| SIGNAL_SEMANTIC_ASSET_CONVEYOR_MOVING | 30 | Conveyor state formerly exposed as the &#34;moving&#34; property. |
+| SIGNAL_SEMANTIC_ASSET_SENSOR_TRIGGERED | 40 | Generic sensor activation or detection state. |
+| SIGNAL_SEMANTIC_ASSET_HMI_INSTRUCTIONS_VISIBLE | 50 | Whether an HMI is currently showing work instructions. |
+| SIGNAL_SEMANTIC_ASSET_PART_FEEDER_READY | 60 | Part-feeder availability states. |
+| SIGNAL_SEMANTIC_ASSET_PART_FEEDER_EMPTY | 61 |  |
+| SIGNAL_SEMANTIC_ROBOT_ACKNOWLEDGE | 100 | Robot input that the robot program waits on to continue, e.g. after a worker confirmed a step, for an adapter that implements the ACKNOWLEDGE command by pulsing it, as the UR adapter does. It describes how the adapter implements the command; it is not a requirement (cobotar/Authoring#106). The adapter owns it, so it is readable but not writable by clients. |
+| SIGNAL_SEMANTIC_ROBOT_FREE_DRIVE | 101 | Robot output that puts the robot in free drive while it is set, e.g. a digital output wired to a configurable input with the Freedrive action, or a register that the robot program watches, for an adapter that implements FREE_DRIVE_START and FREE_DRIVE_STOP by setting and clearing it. It describes how the adapter implements the commands; it is not a requirement (cobotar/Authoring#106). The adapter owns it, so it is readable but not writable by clients. |
+
+
+
+
+
+
+
+
+
+
+<a name="resources_v1_asset_adapter-proto"></a>
+<p align="right"><a href="#top">Top</a></p>
+
+## resources/v1/asset_adapter.proto
+
+
+
+<a name="resources-v1-AssetAdapterCommandCapability"></a>
+
+### AssetAdapterCommandCapability
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| type | [AssetAdapterCommandType](#resources-v1-AssetAdapterCommandType) |  |  |
+
+
+
+
+
+
+<a name="resources-v1-AssetAdapterInfoMessage"></a>
+
+### AssetAdapterInfoMessage
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| asset_id | [string](#string) |  |  |
+| adapter_version | [string](#string) |  | Version of the adapter implementation, not the Protobuf API. |
+| controller | [AssetControllerIdentity](#resources-v1-AssetControllerIdentity) |  | Identity actually reported by the connected asset controller. |
+| capabilities_revision | [string](#string) |  | Deterministic fingerprint of adapter_definition_id and the effective signal catalog. |
+| adapter_definition_id | [string](#string) |  | Static adapter capabilities selected by the asset definition. |
+| signal_catalog | [common.v1.SignalCatalog](#common-v1-SignalCatalog) |  |  |
+
+
+
+
+
+
+<a name="resources-v1-AssetAdapterTelemetryCapability"></a>
+
+### AssetAdapterTelemetryCapability
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| type | [AssetAdapterTelemetryType](#resources-v1-AssetAdapterTelemetryType) |  |  |
+| frequency_hz | [double](#double) | optional | Publication rate guaranteed by the adapter definition. |
+
+
+
+
+
+
+<a name="resources-v1-AssetControllerIdentity"></a>
+
+### AssetControllerIdentity
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| manufacturer | [string](#string) |  |  |
+| model | [string](#string) |  |  |
+| serial_number | [string](#string) |  |  |
+| controller_software_version | [string](#string) |  |  |
+
+
+
+
+
+
+
+
+<a name="resources-v1-AssetAdapterCommandType"></a>
+
+### AssetAdapterCommandType
+
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| ASSET_ADAPTER_COMMAND_TYPE_UNSPECIFIED | 0 |  |
+| ASSET_ADAPTER_COMMAND_TYPE_WRITE_SIGNALS | 1 |  |
+| ASSET_ADAPTER_COMMAND_TYPE_TRIGGER | 2 |  |
+| ASSET_ADAPTER_COMMAND_TYPE_START | 3 |  |
+| ASSET_ADAPTER_COMMAND_TYPE_STOP | 4 |  |
+| ASSET_ADAPTER_COMMAND_TYPE_RESET | 5 |  |
+| ASSET_ADAPTER_COMMAND_TYPE_SET_SPEED | 6 |  |
+
+
+
+<a name="resources-v1-AssetAdapterTelemetryType"></a>
+
+### AssetAdapterTelemetryType
+
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| ASSET_ADAPTER_TELEMETRY_TYPE_UNSPECIFIED | 0 |  |
+| ASSET_ADAPTER_TELEMETRY_TYPE_STATE | 1 |  |
+| ASSET_ADAPTER_TELEMETRY_TYPE_SIGNAL_STATE | 2 |  |
+| ASSET_ADAPTER_TELEMETRY_TYPE_FAULT | 3 |  |
+| ASSET_ADAPTER_TELEMETRY_TYPE_RESULT | 4 |  |
+
+
+
+
+
+
+
+
+
+
+<a name="resources_v1_asset_definition-proto"></a>
+<p align="right"><a href="#top">Top</a></p>
+
+## resources/v1/asset_definition.proto
+
+
+
+<a name="resources-v1-AssetDefinition"></a>
+
+### AssetDefinition
+TODO: add ToolRole or similar way to express capabilities?
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| id | [string](#string) |  |  |
+| name | [string](#string) |  | Name of the asset |
+| icon | [string](#string) |  | Optional icon representing the asset |
+| description | [string](#string) |  | Optional description of the asset |
+| type | [AssetType](#resources-v1-AssetType) |  |  |
+| model_id | [string](#string) |  |  |
+| vision | [VisionCapability](#resources-v1-VisionCapability) |  |  |
+| asset_adapter_definition_id | [string](#string) |  | Selects the static adapter implementation and capability contract used by every instance of this asset definition. |
+
+
+
+
+
+
+<a name="resources-v1-AssetDefinitions"></a>
+
+### AssetDefinitions
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| items | [AssetDefinition](#resources-v1-AssetDefinition) | repeated |  |
+
+
+
+
+
+
+<a name="resources-v1-VisionCapability"></a>
+
+### VisionCapability
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| supported_validation_modes | [ValidationMode](#resources-v1-ValidationMode) | repeated |  |
+| supported_part_definition_ids | [string](#string) | repeated |  |
+| constraints | [common.v1.KeyValueConstraint](#common-v1-KeyValueConstraint) | repeated |  |
+
+
+
+
+
+
+
+
+<a name="resources-v1-AssetType"></a>
+
+### AssetType
+
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| ASSET_TYPE_UNSPECIFIED | 0 |  |
+| ASSET_TYPE_CAMERA | 1 | Vision device used for inspection, guidance, or detection. |
+| ASSET_TYPE_LIGHT | 2 | Lighting device such as ring light, spot light, or backlight. |
+| ASSET_TYPE_CONVEYOR | 3 | Conveying device used to move workpieces or pallets between areas. |
+| ASSET_TYPE_SENSOR | 4 | Generic sensor asset such as prox sensor, load cell, scanner, or IO sensor. |
+| ASSET_TYPE_HMI | 5 | Human-machine interface such as touch panel, button box, or stack-light UI endpoint. |
+| ASSET_TYPE_PART_FEEDER | 8 | Feeder/presentation device used to supply parts in a controlled way. |
+
+
+
+<a name="resources-v1-ValidationMode"></a>
+
+### ValidationMode
+
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| VALIDATION_MODE_UNSPECIFIED | 0 |  |
+| VALIDATION_MODE_PRESENCE_CHECK | 1 |  |
+| VALIDATION_MODE_POSE_CHECK | 2 |  |
+| VALIDATION_MODE_FASTENER_CHECK | 3 |  |
+| VALIDATION_MODE_LABEL_CHECK | 4 |  |
+| VALIDATION_MODE_SURFACE_CHECK | 5 |  |
+
+
+
+
+
+
+
+
+
+
+<a name="robot_v1_robot_adapter-proto"></a>
+<p align="right"><a href="#top">Top</a></p>
+
+## robot/v1/robot_adapter.proto
+
+
+
+<a name="robot-v1-RobotAdapterCommandCapability"></a>
+
+### RobotAdapterCommandCapability
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| type | [RobotAdapterCommandType](#robot-v1-RobotAdapterCommandType) |  |  |
+
+
+
+
+
+
+<a name="robot-v1-RobotAdapterInfoMessage"></a>
+
+### RobotAdapterInfoMessage
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| robot_id | [string](#string) |  |  |
+| adapter_version | [string](#string) |  | Version of the adapter implementation, not the Protobuf API. |
+| controller | [RobotControllerIdentity](#robot-v1-RobotControllerIdentity) |  | Identity actually reported by the connected controller. |
+| capabilities_revision | [string](#string) |  | Deterministic fingerprint of adapter_definition_id and the effective signal catalog. |
+| adapter_definition_id | [string](#string) |  | Static adapter capabilities selected by the robot definition. |
+| signal_catalog | [common.v1.SignalCatalog](#common-v1-SignalCatalog) |  | Signals configured for this connected robot instance. |
+
+
+
+
+
+
+<a name="robot-v1-RobotAdapterPlanCapability"></a>
+
+### RobotAdapterPlanCapability
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| type | [RobotAdapterPlanType](#robot-v1-RobotAdapterPlanType) |  |  |
+
+
+
+
+
+
+<a name="robot-v1-RobotAdapterTelemetryCapability"></a>
+
+### RobotAdapterTelemetryCapability
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| type | [RobotAdapterTelemetryType](#robot-v1-RobotAdapterTelemetryType) |  |  |
+| frequency_hz | [double](#double) | optional | Publication rate guaranteed by the adapter definition. |
+
+
+
+
+
+
+<a name="robot-v1-RobotControllerIdentity"></a>
+
+### RobotControllerIdentity
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| manufacturer | [string](#string) |  |  |
+| model | [string](#string) |  |  |
+| serial_number | [string](#string) |  |  |
+| controller_software_version | [string](#string) |  |  |
+
+
+
+
+
+
+
+
+<a name="robot-v1-RobotAdapterCommandType"></a>
+
+### RobotAdapterCommandType
+RobotAdapterCommandType is a command that an adapter definition offers. The
+command is the capability: how the adapter implements it, e.g. an I/O signal
+for ACKNOWLEDGE, is up to the adapter, and isn&#39;t required of the robot
+(cobotar/Authoring#106).
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| ROBOT_ADAPTER_COMMAND_TYPE_UNSPECIFIED | 0 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_PROGRAM_PLAY | 1 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_PROGRAM_PAUSE | 2 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_PROGRAM_STOP | 3 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_ACKNOWLEDGE | 10 | Lets the robot program continue a step it waits on, e.g. after a worker confirmed it. |
+| ROBOT_ADAPTER_COMMAND_TYPE_SHOW_POPUP | 11 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_HIDE_POPUP | 12 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_LOAD_PROGRAM | 20 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_LOAD_INSTALLATION | 21 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_POWER_ON | 30 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_POWER_OFF | 31 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_BRAKE_RELEASE | 32 |  |
+| ROBOT_ADAPTER_COMMAND_TYPE_FREE_DRIVE_START | 40 | Free drive: the robot can be moved by hand. START and STOP are idempotent, like PROGRAM_PLAY and PROGRAM_PAUSE. |
+| ROBOT_ADAPTER_COMMAND_TYPE_FREE_DRIVE_STOP | 41 |  |
+
+
+
+<a name="robot-v1-RobotAdapterPlanType"></a>
+
+### RobotAdapterPlanType
+RobotAdapterPlanType is a plan of the robot&#39;s next motion that an adapter
+publishes, however it gets it (e.g. from the robot program).
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| ROBOT_ADAPTER_PLAN_TYPE_UNSPECIFIED | 0 |  |
+| ROBOT_ADAPTER_PLAN_TYPE_PATH | 1 | The TCP path of the next motion: plan.robot.path.{robot_instance_id}.{plan_id}. |
+| ROBOT_ADAPTER_PLAN_TYPE_WAYPOINTS | 2 | The waypoints of the next motion. |
+| ROBOT_ADAPTER_PLAN_TYPE_JOINT_ANGLES | 3 | The joint angles the robot will move to. |
+
+
+
+<a name="robot-v1-RobotAdapterTelemetryType"></a>
+
+### RobotAdapterTelemetryType
+
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| ROBOT_ADAPTER_TELEMETRY_TYPE_UNSPECIFIED | 0 |  |
+| ROBOT_ADAPTER_TELEMETRY_TYPE_ROBOT_STATE | 1 |  |
+| ROBOT_ADAPTER_TELEMETRY_TYPE_JOINT_STATE | 2 |  |
+| ROBOT_ADAPTER_TELEMETRY_TYPE_TCP_POSE | 3 |  |
+| ROBOT_ADAPTER_TELEMETRY_TYPE_TCP_WRENCH | 4 |  |
+| ROBOT_ADAPTER_TELEMETRY_TYPE_IO_STATE | 5 |  |
+
+
+
+
+
+
+
+
+
+
+<a name="resources_v1_resource_requirement-proto"></a>
+<p align="right"><a href="#top">Top</a></p>
+
+## resources/v1/resource_requirement.proto
+
+
+
+<a name="resources-v1-ConsumerResourceRequirement"></a>
+
+### ConsumerResourceRequirement
+ConsumerResourceRequirement attaches a capability requirement to the
+consumer property that resolves to a robot or asset input slot.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| resource_property_key | [string](#string) |  |  |
+| requirement | [ResourceRequirement](#resources-v1-ResourceRequirement) |  |  |
+
+
+
+
+
+
+<a name="resources-v1-ResourceAssetTypeRequirement"></a>
+
+### ResourceAssetTypeRequirement
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| type | [AssetType](#resources-v1-AssetType) |  |  |
+
+
+
+
+
+
+<a name="resources-v1-ResourceCommandRequirement"></a>
+
+### ResourceCommandRequirement
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| robot_command | [robot.v1.RobotAdapterCommandType](#robot-v1-RobotAdapterCommandType) |  |  |
+| asset_command | [AssetAdapterCommandType](#resources-v1-AssetAdapterCommandType) |  |  |
+
+
+
+
+
+
+<a name="resources-v1-ResourcePlanRequirement"></a>
+
+### ResourcePlanRequirement
+ResourcePlanRequirement asks for a plan of the robot&#39;s next motion, which the
+robot&#39;s adapter definition lists in plans.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| robot_plan | [robot.v1.RobotAdapterPlanType](#robot-v1-RobotAdapterPlanType) |  |  |
+
+
+
+
+
+
+<a name="resources-v1-ResourceRequirement"></a>
+
+### ResourceRequirement
+ResourceRequirement describes one capability that a resource must provide.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| level | [ResourceRequirementLevel](#resources-v1-ResourceRequirementLevel) |  |  |
+| command | [ResourceCommandRequirement](#resources-v1-ResourceCommandRequirement) |  |  |
+| telemetry | [ResourceTelemetryRequirement](#resources-v1-ResourceTelemetryRequirement) |  |  |
+| signal | [ResourceSignalRequirement](#resources-v1-ResourceSignalRequirement) |  |  |
+| asset_type | [ResourceAssetTypeRequirement](#resources-v1-ResourceAssetTypeRequirement) |  |  |
+| plan | [ResourcePlanRequirement](#resources-v1-ResourcePlanRequirement) |  |  |
+
+
+
+
+
+
+<a name="resources-v1-ResourceRequirements"></a>
+
+### ResourceRequirements
+ResourceRequirements provides presence semantics when a repeated requirement
+list is replaced by an update request. A present message with no items clears
+the list; an absent message leaves it unchanged.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| items | [ResourceRequirement](#resources-v1-ResourceRequirement) | repeated |  |
+
+
+
+
+
+
+<a name="resources-v1-ResourceSignalRequirement"></a>
+
+### ResourceSignalRequirement
+ResourceSignalRequirement selects a signal by stable id, common semantic,
+or a property containing the configured signal id. With no selector, any
+signal matching the data type and direction satisfies the requirement.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| data_type | [common.v1.SignalDataType](#common-v1-SignalDataType) |  | Required signal data type. UNSPECIFIED means any data type, and is only allowed when signal_id or signal_id_property_key selects the signal. |
+| readable | [bool](#bool) |  |  |
+| writable | [bool](#bool) |  |  |
+| signal_id | [string](#string) |  |  |
+| semantic | [common.v1.SignalSemantic](#common-v1-SignalSemantic) |  |  |
+| signal_id_property_key | [string](#string) |  | PropertyTemplate.key whose configured STRING or ENUM value selects the signal for a concrete feedback, action, or function instance. Binding diagnostics replace this selector with the resolved signal_id before reporting it. An UNSPECIFIED data_type remains unspecified to mean any data type. |
+
+
+
+
+
+
+<a name="resources-v1-ResourceTelemetryRequirement"></a>
+
+### ResourceTelemetryRequirement
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| robot_telemetry | [robot.v1.RobotAdapterTelemetryType](#robot-v1-RobotAdapterTelemetryType) |  |  |
+| asset_telemetry | [AssetAdapterTelemetryType](#resources-v1-AssetAdapterTelemetryType) |  |  |
+| minimum_frequency_hz | [double](#double) | optional | Minimum publication frequency needed by the consumer. When omitted, any frequency supplied by the adapter satisfies the requirement. |
+
+
+
+
+
+
+
+
+<a name="resources-v1-ResourceRequirementLevel"></a>
+
+### ResourceRequirementLevel
+ResourceRequirementLevel says whether a consumer can still operate when a
+resource capability is unavailable.
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| RESOURCE_REQUIREMENT_LEVEL_UNSPECIFIED | 0 |  |
+| RESOURCE_REQUIREMENT_LEVEL_REQUIRED | 1 |  |
+| RESOURCE_REQUIREMENT_LEVEL_OPTIONAL | 2 |  |
+
+
+
+
+
+
+
+
+
+
+<a name="ar_v1_input_slot-proto"></a>
+<p align="right"><a href="#top">Top</a></p>
+
+## ar/v1/input_slot.proto
+
+
+
+<a name="ar-v1-ARActorSelector"></a>
+
+### ARActorSelector
+ARActorSelector identifies the actor whose tasks are considered by a run
+selector.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| current_worker | [bool](#bool) |  | Use the worker authenticated in the current AR application session. Because scalar presence is represented by a non-default value here, this field must be true when selected. |
+| resource_slot_id | [string](#string) |  | Use the robot bound to another ROBOT input slot in the same AR config. The referenced slot must exist and have resource_type ROBOT; this cross-entity constraint must be checked by the application/backend. |
+
+
+
+
+
+
+<a name="ar-v1-ARInputSlotAddMessage"></a>
+
+### ARInputSlotAddMessage
+ARInputSlotAddMessage creates a new config-owned input slot.
+
+The source kind determines the generated property&#39;s value kind. If the source
+kind must change later, prefer delete &#43; recreate. A run selector is a mutable
+resolution policy and may be changed with ARInputSlotUpdateMessage.
+Resource slots are always required; context slots are always optional.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| config_id | [string](#string) |  | Owning AR config to attach the new slot to. |
+| name | [string](#string) |  |  |
+| icon | [string](#string) |  |  |
+| description | [string](#string) |  |  |
+| resource_type | [ARResourceSlotType](#ar-v1-ARResourceSlotType) |  | Use for slots that should be bound to a resource instance. |
+| context_type | [ARContextSlotType](#ar-v1-ARContextSlotType) |  | Use for slots that should be populated from runtime context. |
+| run_selector | [ARRunContextSelector](#ar-v1-ARRunContextSelector) |  | Required resolution policy for process, sequence, and task run context slots. |
+| explicit_requirements | [resources.v1.ResourceRequirement](#resources-v1-ResourceRequirement) | repeated | Initial author-authored resource constraints. |
+
+
+
+
+
+
+<a name="ar-v1-ARInputSlotDeleteMessage"></a>
+
+### ARInputSlotDeleteMessage
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| id | [string](#string) |  | Slot to delete. |
+
+
+
+
+
+
+<a name="ar-v1-ARInputSlotMessage"></a>
+
+### ARInputSlotMessage
+ARInputSlotMessage is the authoritative config-owned input slot entity for
+AR configs.
+
+The backend is expected to derive and manage generated_property_id from the
+slot identity and value kind. Users should not author or edit the generated
+property directly.
+
+Resource slots are mandatory and materialization fails if no compatible
+resource binding can satisfy them. Context slots are optional and leave their
+generated property empty when the requested context cannot be resolved.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| id | [string](#string) |  | Stable slot identifier used by configs and runtime resolution. |
+| config_id | [string](#string) |  | Owning AR config. |
+| name | [string](#string) |  |  |
+| icon | [string](#string) |  |  |
+| description | [string](#string) |  |  |
+| generated_property_id | [string](#string) |  | Server-managed property that should receive the resolved slot value at runtime. |
+| resource_type | [ARResourceSlotType](#ar-v1-ARResourceSlotType) |  | Selected when this slot expects a concrete resource binding. |
+| context_type | [ARContextSlotType](#ar-v1-ARContextSlotType) |  | Selected when this slot expects a runtime context value. |
+| run_selector | [ARRunContextSelector](#ar-v1-ARRunContextSelector) |  | Required resolution policy for process, sequence, and task run context slots. |
+| explicit_requirements | [resources.v1.ResourceRequirement](#resources-v1-ResourceRequirement) | repeated | Author-authored constraints in addition to requirements derived from consumers. |
+
+
+
+
+
+
+<a name="ar-v1-ARInputSlotMessages"></a>
+
+### ARInputSlotMessages
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| slots | [ARInputSlotMessage](#ar-v1-ARInputSlotMessage) | repeated | Config-owned input slots. |
+
+
+
+
+
+
+<a name="ar-v1-ARInputSlotUpdateMessage"></a>
+
+### ARInputSlotUpdateMessage
+ARInputSlotUpdateMessage updates the editable fields and resolution policy of
+an existing slot.
+
+The source kind and generated_property_id are intentionally not updated here.
+Those are structural and should be changed via recreate. The run selector may
+be updated because it changes resolution policy without changing value type.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| id | [string](#string) |  | Slot to update. |
+| name | [string](#string) |  |  |
+| icon | [string](#string) |  |  |
+| description | [string](#string) |  |  |
+| run_selector | [ARRunContextSelector](#ar-v1-ARRunContextSelector) |  | Optional replacement policy; valid only for an existing run-context slot. The backend must load the existing slot and verify that the selector matches its immutable context_type. |
+| explicit_requirements | [resources.v1.ResourceRequirements](#resources-v1-ResourceRequirements) |  | When present, replaces the explicit constraints of an existing resource slot. The backend must load the slot and enforce the same signal/asset-type compatibility rules as ARInputSlotMessage. |
+
+
+
+
+
+
+<a name="ar-v1-ARRunContextSelector"></a>
+
+### ARRunContextSelector
+ARRunContextSelector selects one of an actor&#39;s runs for the owning input
+slot:
+
+- TASK_RUN_ID returns the task the selection picks.
+- SEQUENCE_RUN_ID returns that task&#39;s immediate parent sequence.
+- PROCESS_RUN_ID returns a process run, chosen so it stays the same while
+  the actor works through it: the first ordered process run with a task the
+  selection could pick (for ASSIGNED, a task assigned to the actor that isn&#39;t
+  done; for ACTIONABLE, also a task the actor could take over), kept until it
+  is done or aborted. LAST_COMPLETED returns the most recently completed
+  process run with a task the actor completed, and NEXT_EXPECTED the process
+  run after the ASSIGNED one that has a task assigned to the actor.
+
+FIRST_IN_ERROR is intentionally limited to TASK_RUN_ID and is not projected
+to a parent sequence or process.
+
+If no run satisfies the policy, resolution produces no value and the
+context slot&#39;s generated property remains empty.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| selection | [ARRunSelection](#ar-v1-ARRunSelection) |  | Policy used to choose the actor&#39;s run. |
+| actor | [ARActorSelector](#ar-v1-ARActorSelector) |  | Actor whose tasks are considered. |
+
+
+
+
+
+
+
+
+<a name="ar-v1-ARContextSlotType"></a>
+
+### ARContextSlotType
+
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| AR_CONTEXT_SLOT_TYPE_UNSPECIFIED | 0 | No runtime context selected. Invalid for stored or add-requested slots. |
+| AR_CONTEXT_SLOT_TYPE_LINE_ID | 1 | Slot resolves to the line containing the binding target, if known. |
+| AR_CONTEXT_SLOT_TYPE_CELL_ID | 2 | Slot resolves to the targeted cell or the parent cell of the targeted station. |
+| AR_CONTEXT_SLOT_TYPE_STATION_ID | 3 | Slot resolves to the targeted station. This may be empty for a cell-level binding when no station has been established by the runtime session. |
+| AR_CONTEXT_SLOT_TYPE_WORKER_ID | 4 | Slot resolves to the worker authenticated in the AR application session. |
+| AR_CONTEXT_SLOT_TYPE_PROCESS_RUN_ID | 5 | Slot resolves to a process run id selected by run_selector. |
+| AR_CONTEXT_SLOT_TYPE_SEQUENCE_RUN_ID | 6 | Slot resolves to a sequence run id selected by run_selector. |
+| AR_CONTEXT_SLOT_TYPE_TASK_RUN_ID | 7 | Slot resolves to a task run id selected by run_selector. |
+
+
+
+<a name="ar-v1-ARResourceSlotType"></a>
+
+### ARResourceSlotType
+
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| AR_RESOURCE_SLOT_TYPE_UNSPECIFIED | 0 | No resource kind selected. Invalid for stored or add-requested slots. |
+| AR_RESOURCE_SLOT_TYPE_ROBOT | 1 | Slot expects a concrete robot instance. |
+| AR_RESOURCE_SLOT_TYPE_ASSET | 2 | Slot expects a concrete asset instance. |
+
+
+
+<a name="ar-v1-ARRunSelection"></a>
+
+### ARRunSelection
+ARRunSelection defines which of an actor&#39;s tasks a run context slot follows.
+
+Candidate tasks are limited to ProcessRuns associated with the station or
+cell targeted by the resolved ARConfigBindingMessage. The backend assigns
+tasks to actors when a run is loaded and when actors become available, so
+most tasks are assigned to someone; an actor is a candidate for the tasks it
+could take over (TaskRun.candidate_actors). Tasks that cannot be assigned to
+or performed by the selected actor are excluded unless a policy explicitly
+selects historical or errored work.
+
+Unless a policy specifies otherwise, candidate ProcessRuns are ordered by:
+1. state precedence: IN_PROGRESS, READY, QUEUED
+2. initiated_at ascending
+3. id ascending
+
+Within each ProcessRun, task order follows ProcessRun.task_run_ids. The
+runtime must populate that list in canonical execution order. IDs provide a
+deterministic tie-breaker when a policy otherwise considers candidates
+equivalent.
+
+To summarize
+• ASSIGNED: the actor&#39;s own task, the one it&#39;s working on or can start now.
+• ACTIONABLE: like ASSIGNED, or else work the actor could take over now.
+• NEXT_EXPECTED: the actor&#39;s task after that, which may still be blocked.
+• LAST_COMPLETED: the actor&#39;s most recently completed task.
+• FIRST_IN_ERROR: the actor&#39;s failed task, which needs attention.
+
+Guidance for a worker usually follows ACTIONABLE, and guidance for a robot
+ASSIGNED; a robot actor can&#39;t use ACTIONABLE. Feedback that shows a task
+assigned to another actor should make that clear.
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| AR_RUN_SELECTION_UNSPECIFIED | 0 | No selection policy specified. Invalid for a stored run selector. |
+| AR_RUN_SELECTION_ACTIONABLE | 1 | Select what the actor can do now: the ASSIGNED task, or, when the actor has none, the first ordered READY task assigned to another actor or to none that the actor could take over (it is a feasible candidate, and the task can be reassigned).
+
+Not valid for a robot actor, whose work is decided by assignment. |
+| AR_RUN_SELECTION_ASSIGNED | 2 | Select the actor&#39;s own task: the first ordered task assigned to the actor that it is working on (IN_PROGRESS or SUSPENDED), or else the first ordered task assigned to it that it can start now (READY and can_do).
+
+The task stays selected while the actor works on it, and the actor&#39;s next task is selected once it is done. Tasks assigned to other actors are never selected. |
+| AR_RUN_SELECTION_NEXT_EXPECTED | 3 | Select the actor&#39;s next task after the ASSIGNED one: the first later ordered task assigned to the actor that isn&#39;t done, even if it can&#39;t start yet. Without an ASSIGNED task, the actor&#39;s first task that isn&#39;t done. |
+| AR_RUN_SELECTION_LAST_COMPLETED | 4 | Select the actor&#39;s completed task with the latest completed_at timestamp. Canonical execution order and then id are used as tie-breakers. |
+| AR_RUN_SELECTION_FIRST_IN_ERROR | 5 | Select the first ordered FAILED task associated with the actor (assigned to it, or with the actor as a candidate). This policy is valid only for TASK_RUN_ID. |
+
+
+
+
+
+
+
+
+
+
+<a name="ar_v1_generation-proto"></a>
+<p align="right"><a href="#top">Top</a></p>
+
+## ar/v1/generation.proto
+
+
+
+<a name="ar-v1-ContextInput"></a>
+
+### ContextInput
+A property of a feedback or action definition that takes a context of the AR config, e.g. a task run ID.
+Generated content mirrors it from the config&#39;s first input slot of that context type
+(ARInputSlotMessage.generated_property_id); without such a slot it stays at its default. An author may wire it the
+same way, or to anything else.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| property_key | [string](#string) |  | The key of a STRING property template of the definition. |
+| context | [ARContextSlotType](#ar-v1-ARContextSlotType) |  |  |
+
+
+
+
+
+
+
+
+<a name="ar-v1-DefinitionGeneration"></a>
+
+### DefinitionGeneration
+DefinitionGeneration says whether an instance of a feedback or action definition can be generated: created without
+an author, as the default implementation of a presentation strategy role (PresentationRole) (cobotar/protocol#8).
+
+Generated content gets only what the backend can derive from the AR config:
+ - each of its context inputs (ContextInput) mirrors the config&#39;s first input slot of that context type;
+ - a definition that takes a robot (a ROBOT property with the key &#34;robot&#34;) is linked to the config&#39;s robot slot;
+ - a definition that needs a frame (ExecutionContract.require_frame) is anchored to `&lt;environment&gt;`, the station or
+   cell the config is bound to, at a position the definition chooses so that generated panels don&#39;t overlap; a
+   panel faces the user and can be moved and pinned (its &#34;face_user&#34; and &#34;moveable&#34; properties);
+ - every other property keeps its default.
+
+A role whose default is AUTHOR_ONLY is refused, and so is generated content that the config can&#39;t wire: a robot
+definition in a config without exactly one robot slot.
+
+| Name | Number | Description |
+| ---- | ------ | ----------- |
+| DEFINITION_GENERATION_UNSPECIFIED | 0 |  |
+| DEFINITION_GENERATION_AUTO | 1 | Generated content works from its context alone, e.g. Instruction, Target ghost or Complete task. |
+| DEFINITION_GENERATION_AUTO_WITH_TASK_DATA | 2 | Generated content works, but shows something only when its task carries the data it needs, and nothing for other tasks. E.g. snap guides from the task&#39;s insertion or approach offset (which recipe generation takes from the assembly node&#39;s hints in the CAD export), a tolerance zone or pose validator from its orientation constraint, or a torque confirmation from its tool-feedback validation and the part&#39;s default torque. |
+| DEFINITION_GENERATION_AUTHOR_ONLY | 3 | Needs an author: content of its own (a text, an icon, a place, a zone), a resource the context doesn&#39;t give (a camera, a robot signal), or data no export carries (contact surfaces). It can&#39;t be a role&#39;s default. |
+
+
+
+
+
+
+
+
+
+
 <a name="common_v1_catalog_status-proto"></a>
 <p align="right"><a href="#top">Top</a></p>
 
@@ -2542,646 +3509,6 @@ Used to specify the type of a property
 
 
 
-<a name="common_v1_signal-proto"></a>
-<p align="right"><a href="#top">Top</a></p>
-
-## common/v1/signal.proto
-
-
-
-<a name="common-v1-SignalCatalog"></a>
-
-### SignalCatalog
-SignalCatalog contains the effective signals exposed by one resource instance.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| resource_id | [string](#string) |  |  |
-| signals | [SignalDefinition](#common-v1-SignalDefinition) | repeated |  |
-
-
-
-
-
-
-<a name="common-v1-SignalDefinition"></a>
-
-### SignalDefinition
-SignalDefinition describes one stable, adapter-facing signal independently
-of the transport or controller register that implements it.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| signal_id | [string](#string) |  |  |
-| name | [string](#string) |  |  |
-| data_type | [SignalDataType](#common-v1-SignalDataType) |  |  |
-| readable | [bool](#bool) |  |  |
-| writable | [bool](#bool) |  |  |
-| semantic | [SignalSemantic](#common-v1-SignalSemantic) |  |  |
-
-
-
-
-
-
-
-
-<a name="common-v1-SignalDataType"></a>
-
-### SignalDataType
-SignalDataType is the value type exposed by a readable or writable signal.
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| SIGNAL_DATA_TYPE_UNSPECIFIED | 0 |  |
-| SIGNAL_DATA_TYPE_BOOL | 1 |  |
-| SIGNAL_DATA_TYPE_INT32 | 2 |  |
-| SIGNAL_DATA_TYPE_DOUBLE | 3 |  |
-| SIGNAL_DATA_TYPE_STRING | 4 |  |
-
-
-
-<a name="common-v1-SignalSemantic"></a>
-
-### SignalSemantic
-SignalSemantic gives common resource signals a stable meaning independent of
-the adapter-specific signal id. Unspecified is valid for non-standard signals.
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| SIGNAL_SEMANTIC_UNSPECIFIED | 0 |  |
-| SIGNAL_SEMANTIC_ASSET_CAMERA_ACTIVE | 10 | Camera state formerly exposed as &#34;active&#34; and &#34;error_detected&#34; properties. |
-| SIGNAL_SEMANTIC_ASSET_CAMERA_ERROR_DETECTED | 11 |  |
-| SIGNAL_SEMANTIC_ASSET_LIGHT_RED | 20 | Stack-light outputs formerly exposed as &#34;red&#34;, &#34;yellow&#34;, and &#34;green&#34; properties. |
-| SIGNAL_SEMANTIC_ASSET_LIGHT_YELLOW | 21 |  |
-| SIGNAL_SEMANTIC_ASSET_LIGHT_GREEN | 22 |  |
-| SIGNAL_SEMANTIC_ASSET_CONVEYOR_MOVING | 30 | Conveyor state formerly exposed as the &#34;moving&#34; property. |
-| SIGNAL_SEMANTIC_ASSET_SENSOR_TRIGGERED | 40 | Generic sensor activation or detection state. |
-| SIGNAL_SEMANTIC_ASSET_HMI_INSTRUCTIONS_VISIBLE | 50 | Whether an HMI is currently showing work instructions. |
-| SIGNAL_SEMANTIC_ASSET_PART_FEEDER_READY | 60 | Part-feeder availability states. |
-| SIGNAL_SEMANTIC_ASSET_PART_FEEDER_EMPTY | 61 |  |
-| SIGNAL_SEMANTIC_ROBOT_ACKNOWLEDGE | 100 | Robot input that the robot program waits on to continue, e.g. after a worker confirmed a step, for an adapter that implements the ACKNOWLEDGE command by pulsing it, as the UR adapter does. It describes how the adapter implements the command; it is not a requirement (cobotar/Authoring#106). The adapter owns it, so it is readable but not writable by clients. |
-| SIGNAL_SEMANTIC_ROBOT_FREE_DRIVE | 101 | Robot output that puts the robot in free drive while it is set, e.g. a digital output wired to a configurable input with the Freedrive action, or a register that the robot program watches, for an adapter that implements FREE_DRIVE_START and FREE_DRIVE_STOP by setting and clearing it. It describes how the adapter implements the commands; it is not a requirement (cobotar/Authoring#106). The adapter owns it, so it is readable but not writable by clients. |
-
-
-
-
-
-
-
-
-
-
-<a name="resources_v1_asset_adapter-proto"></a>
-<p align="right"><a href="#top">Top</a></p>
-
-## resources/v1/asset_adapter.proto
-
-
-
-<a name="resources-v1-AssetAdapterCommandCapability"></a>
-
-### AssetAdapterCommandCapability
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| type | [AssetAdapterCommandType](#resources-v1-AssetAdapterCommandType) |  |  |
-
-
-
-
-
-
-<a name="resources-v1-AssetAdapterInfoMessage"></a>
-
-### AssetAdapterInfoMessage
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| asset_id | [string](#string) |  |  |
-| adapter_version | [string](#string) |  | Version of the adapter implementation, not the Protobuf API. |
-| controller | [AssetControllerIdentity](#resources-v1-AssetControllerIdentity) |  | Identity actually reported by the connected asset controller. |
-| capabilities_revision | [string](#string) |  | Deterministic fingerprint of adapter_definition_id and the effective signal catalog. |
-| adapter_definition_id | [string](#string) |  | Static adapter capabilities selected by the asset definition. |
-| signal_catalog | [common.v1.SignalCatalog](#common-v1-SignalCatalog) |  |  |
-
-
-
-
-
-
-<a name="resources-v1-AssetAdapterTelemetryCapability"></a>
-
-### AssetAdapterTelemetryCapability
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| type | [AssetAdapterTelemetryType](#resources-v1-AssetAdapterTelemetryType) |  |  |
-| frequency_hz | [double](#double) | optional | Publication rate guaranteed by the adapter definition. |
-
-
-
-
-
-
-<a name="resources-v1-AssetControllerIdentity"></a>
-
-### AssetControllerIdentity
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| manufacturer | [string](#string) |  |  |
-| model | [string](#string) |  |  |
-| serial_number | [string](#string) |  |  |
-| controller_software_version | [string](#string) |  |  |
-
-
-
-
-
-
-
-
-<a name="resources-v1-AssetAdapterCommandType"></a>
-
-### AssetAdapterCommandType
-
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| ASSET_ADAPTER_COMMAND_TYPE_UNSPECIFIED | 0 |  |
-| ASSET_ADAPTER_COMMAND_TYPE_WRITE_SIGNALS | 1 |  |
-| ASSET_ADAPTER_COMMAND_TYPE_TRIGGER | 2 |  |
-| ASSET_ADAPTER_COMMAND_TYPE_START | 3 |  |
-| ASSET_ADAPTER_COMMAND_TYPE_STOP | 4 |  |
-| ASSET_ADAPTER_COMMAND_TYPE_RESET | 5 |  |
-| ASSET_ADAPTER_COMMAND_TYPE_SET_SPEED | 6 |  |
-
-
-
-<a name="resources-v1-AssetAdapterTelemetryType"></a>
-
-### AssetAdapterTelemetryType
-
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| ASSET_ADAPTER_TELEMETRY_TYPE_UNSPECIFIED | 0 |  |
-| ASSET_ADAPTER_TELEMETRY_TYPE_STATE | 1 |  |
-| ASSET_ADAPTER_TELEMETRY_TYPE_SIGNAL_STATE | 2 |  |
-| ASSET_ADAPTER_TELEMETRY_TYPE_FAULT | 3 |  |
-| ASSET_ADAPTER_TELEMETRY_TYPE_RESULT | 4 |  |
-
-
-
-
-
-
-
-
-
-
-<a name="resources_v1_asset_definition-proto"></a>
-<p align="right"><a href="#top">Top</a></p>
-
-## resources/v1/asset_definition.proto
-
-
-
-<a name="resources-v1-AssetDefinition"></a>
-
-### AssetDefinition
-TODO: add ToolRole or similar way to express capabilities?
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| id | [string](#string) |  |  |
-| name | [string](#string) |  | Name of the asset |
-| icon | [string](#string) |  | Optional icon representing the asset |
-| description | [string](#string) |  | Optional description of the asset |
-| type | [AssetType](#resources-v1-AssetType) |  |  |
-| model_id | [string](#string) |  |  |
-| vision | [VisionCapability](#resources-v1-VisionCapability) |  |  |
-| asset_adapter_definition_id | [string](#string) |  | Selects the static adapter implementation and capability contract used by every instance of this asset definition. |
-
-
-
-
-
-
-<a name="resources-v1-AssetDefinitions"></a>
-
-### AssetDefinitions
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| items | [AssetDefinition](#resources-v1-AssetDefinition) | repeated |  |
-
-
-
-
-
-
-<a name="resources-v1-VisionCapability"></a>
-
-### VisionCapability
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| supported_validation_modes | [ValidationMode](#resources-v1-ValidationMode) | repeated |  |
-| supported_part_definition_ids | [string](#string) | repeated |  |
-| constraints | [common.v1.KeyValueConstraint](#common-v1-KeyValueConstraint) | repeated |  |
-
-
-
-
-
-
-
-
-<a name="resources-v1-AssetType"></a>
-
-### AssetType
-
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| ASSET_TYPE_UNSPECIFIED | 0 |  |
-| ASSET_TYPE_CAMERA | 1 | Vision device used for inspection, guidance, or detection. |
-| ASSET_TYPE_LIGHT | 2 | Lighting device such as ring light, spot light, or backlight. |
-| ASSET_TYPE_CONVEYOR | 3 | Conveying device used to move workpieces or pallets between areas. |
-| ASSET_TYPE_SENSOR | 4 | Generic sensor asset such as prox sensor, load cell, scanner, or IO sensor. |
-| ASSET_TYPE_HMI | 5 | Human-machine interface such as touch panel, button box, or stack-light UI endpoint. |
-| ASSET_TYPE_PART_FEEDER | 8 | Feeder/presentation device used to supply parts in a controlled way. |
-
-
-
-<a name="resources-v1-ValidationMode"></a>
-
-### ValidationMode
-
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| VALIDATION_MODE_UNSPECIFIED | 0 |  |
-| VALIDATION_MODE_PRESENCE_CHECK | 1 |  |
-| VALIDATION_MODE_POSE_CHECK | 2 |  |
-| VALIDATION_MODE_FASTENER_CHECK | 3 |  |
-| VALIDATION_MODE_LABEL_CHECK | 4 |  |
-| VALIDATION_MODE_SURFACE_CHECK | 5 |  |
-
-
-
-
-
-
-
-
-
-
-<a name="robot_v1_robot_adapter-proto"></a>
-<p align="right"><a href="#top">Top</a></p>
-
-## robot/v1/robot_adapter.proto
-
-
-
-<a name="robot-v1-RobotAdapterCommandCapability"></a>
-
-### RobotAdapterCommandCapability
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| type | [RobotAdapterCommandType](#robot-v1-RobotAdapterCommandType) |  |  |
-
-
-
-
-
-
-<a name="robot-v1-RobotAdapterInfoMessage"></a>
-
-### RobotAdapterInfoMessage
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| robot_id | [string](#string) |  |  |
-| adapter_version | [string](#string) |  | Version of the adapter implementation, not the Protobuf API. |
-| controller | [RobotControllerIdentity](#robot-v1-RobotControllerIdentity) |  | Identity actually reported by the connected controller. |
-| capabilities_revision | [string](#string) |  | Deterministic fingerprint of adapter_definition_id and the effective signal catalog. |
-| adapter_definition_id | [string](#string) |  | Static adapter capabilities selected by the robot definition. |
-| signal_catalog | [common.v1.SignalCatalog](#common-v1-SignalCatalog) |  | Signals configured for this connected robot instance. |
-
-
-
-
-
-
-<a name="robot-v1-RobotAdapterPlanCapability"></a>
-
-### RobotAdapterPlanCapability
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| type | [RobotAdapterPlanType](#robot-v1-RobotAdapterPlanType) |  |  |
-
-
-
-
-
-
-<a name="robot-v1-RobotAdapterTelemetryCapability"></a>
-
-### RobotAdapterTelemetryCapability
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| type | [RobotAdapterTelemetryType](#robot-v1-RobotAdapterTelemetryType) |  |  |
-| frequency_hz | [double](#double) | optional | Publication rate guaranteed by the adapter definition. |
-
-
-
-
-
-
-<a name="robot-v1-RobotControllerIdentity"></a>
-
-### RobotControllerIdentity
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| manufacturer | [string](#string) |  |  |
-| model | [string](#string) |  |  |
-| serial_number | [string](#string) |  |  |
-| controller_software_version | [string](#string) |  |  |
-
-
-
-
-
-
-
-
-<a name="robot-v1-RobotAdapterCommandType"></a>
-
-### RobotAdapterCommandType
-RobotAdapterCommandType is a command that an adapter definition offers. The
-command is the capability: how the adapter implements it, e.g. an I/O signal
-for ACKNOWLEDGE, is up to the adapter, and isn&#39;t required of the robot
-(cobotar/Authoring#106).
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| ROBOT_ADAPTER_COMMAND_TYPE_UNSPECIFIED | 0 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_PROGRAM_PLAY | 1 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_PROGRAM_PAUSE | 2 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_PROGRAM_STOP | 3 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_ACKNOWLEDGE | 10 | Lets the robot program continue a step it waits on, e.g. after a worker confirmed it. |
-| ROBOT_ADAPTER_COMMAND_TYPE_SHOW_POPUP | 11 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_HIDE_POPUP | 12 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_LOAD_PROGRAM | 20 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_LOAD_INSTALLATION | 21 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_POWER_ON | 30 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_POWER_OFF | 31 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_BRAKE_RELEASE | 32 |  |
-| ROBOT_ADAPTER_COMMAND_TYPE_FREE_DRIVE_START | 40 | Free drive: the robot can be moved by hand. START and STOP are idempotent, like PROGRAM_PLAY and PROGRAM_PAUSE. |
-| ROBOT_ADAPTER_COMMAND_TYPE_FREE_DRIVE_STOP | 41 |  |
-
-
-
-<a name="robot-v1-RobotAdapterPlanType"></a>
-
-### RobotAdapterPlanType
-RobotAdapterPlanType is a plan of the robot&#39;s next motion that an adapter
-publishes, however it gets it (e.g. from the robot program).
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| ROBOT_ADAPTER_PLAN_TYPE_UNSPECIFIED | 0 |  |
-| ROBOT_ADAPTER_PLAN_TYPE_PATH | 1 | The TCP path of the next motion: plan.robot.path.{robot_instance_id}.{plan_id}. |
-| ROBOT_ADAPTER_PLAN_TYPE_WAYPOINTS | 2 | The waypoints of the next motion. |
-| ROBOT_ADAPTER_PLAN_TYPE_JOINT_ANGLES | 3 | The joint angles the robot will move to. |
-
-
-
-<a name="robot-v1-RobotAdapterTelemetryType"></a>
-
-### RobotAdapterTelemetryType
-
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| ROBOT_ADAPTER_TELEMETRY_TYPE_UNSPECIFIED | 0 |  |
-| ROBOT_ADAPTER_TELEMETRY_TYPE_ROBOT_STATE | 1 |  |
-| ROBOT_ADAPTER_TELEMETRY_TYPE_JOINT_STATE | 2 |  |
-| ROBOT_ADAPTER_TELEMETRY_TYPE_TCP_POSE | 3 |  |
-| ROBOT_ADAPTER_TELEMETRY_TYPE_TCP_WRENCH | 4 |  |
-| ROBOT_ADAPTER_TELEMETRY_TYPE_IO_STATE | 5 |  |
-
-
-
-
-
-
-
-
-
-
-<a name="resources_v1_resource_requirement-proto"></a>
-<p align="right"><a href="#top">Top</a></p>
-
-## resources/v1/resource_requirement.proto
-
-
-
-<a name="resources-v1-ConsumerResourceRequirement"></a>
-
-### ConsumerResourceRequirement
-ConsumerResourceRequirement attaches a capability requirement to the
-consumer property that resolves to a robot or asset input slot.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| resource_property_key | [string](#string) |  |  |
-| requirement | [ResourceRequirement](#resources-v1-ResourceRequirement) |  |  |
-
-
-
-
-
-
-<a name="resources-v1-ResourceAssetTypeRequirement"></a>
-
-### ResourceAssetTypeRequirement
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| type | [AssetType](#resources-v1-AssetType) |  |  |
-
-
-
-
-
-
-<a name="resources-v1-ResourceCommandRequirement"></a>
-
-### ResourceCommandRequirement
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| robot_command | [robot.v1.RobotAdapterCommandType](#robot-v1-RobotAdapterCommandType) |  |  |
-| asset_command | [AssetAdapterCommandType](#resources-v1-AssetAdapterCommandType) |  |  |
-
-
-
-
-
-
-<a name="resources-v1-ResourcePlanRequirement"></a>
-
-### ResourcePlanRequirement
-ResourcePlanRequirement asks for a plan of the robot&#39;s next motion, which the
-robot&#39;s adapter definition lists in plans.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| robot_plan | [robot.v1.RobotAdapterPlanType](#robot-v1-RobotAdapterPlanType) |  |  |
-
-
-
-
-
-
-<a name="resources-v1-ResourceRequirement"></a>
-
-### ResourceRequirement
-ResourceRequirement describes one capability that a resource must provide.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| level | [ResourceRequirementLevel](#resources-v1-ResourceRequirementLevel) |  |  |
-| command | [ResourceCommandRequirement](#resources-v1-ResourceCommandRequirement) |  |  |
-| telemetry | [ResourceTelemetryRequirement](#resources-v1-ResourceTelemetryRequirement) |  |  |
-| signal | [ResourceSignalRequirement](#resources-v1-ResourceSignalRequirement) |  |  |
-| asset_type | [ResourceAssetTypeRequirement](#resources-v1-ResourceAssetTypeRequirement) |  |  |
-| plan | [ResourcePlanRequirement](#resources-v1-ResourcePlanRequirement) |  |  |
-
-
-
-
-
-
-<a name="resources-v1-ResourceRequirements"></a>
-
-### ResourceRequirements
-ResourceRequirements provides presence semantics when a repeated requirement
-list is replaced by an update request. A present message with no items clears
-the list; an absent message leaves it unchanged.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| items | [ResourceRequirement](#resources-v1-ResourceRequirement) | repeated |  |
-
-
-
-
-
-
-<a name="resources-v1-ResourceSignalRequirement"></a>
-
-### ResourceSignalRequirement
-ResourceSignalRequirement selects a signal by stable id, common semantic,
-or a property containing the configured signal id. With no selector, any
-signal matching the data type and direction satisfies the requirement.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| data_type | [common.v1.SignalDataType](#common-v1-SignalDataType) |  | Required signal data type. UNSPECIFIED means any data type, and is only allowed when signal_id or signal_id_property_key selects the signal. |
-| readable | [bool](#bool) |  |  |
-| writable | [bool](#bool) |  |  |
-| signal_id | [string](#string) |  |  |
-| semantic | [common.v1.SignalSemantic](#common-v1-SignalSemantic) |  |  |
-| signal_id_property_key | [string](#string) |  | PropertyTemplate.key whose configured STRING or ENUM value selects the signal for a concrete feedback, action, or function instance. Binding diagnostics replace this selector with the resolved signal_id before reporting it. An UNSPECIFIED data_type remains unspecified to mean any data type. |
-
-
-
-
-
-
-<a name="resources-v1-ResourceTelemetryRequirement"></a>
-
-### ResourceTelemetryRequirement
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| robot_telemetry | [robot.v1.RobotAdapterTelemetryType](#robot-v1-RobotAdapterTelemetryType) |  |  |
-| asset_telemetry | [AssetAdapterTelemetryType](#resources-v1-AssetAdapterTelemetryType) |  |  |
-| minimum_frequency_hz | [double](#double) | optional | Minimum publication frequency needed by the consumer. When omitted, any frequency supplied by the adapter satisfies the requirement. |
-
-
-
-
-
-
-
-
-<a name="resources-v1-ResourceRequirementLevel"></a>
-
-### ResourceRequirementLevel
-ResourceRequirementLevel says whether a consumer can still operate when a
-resource capability is unavailable.
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| RESOURCE_REQUIREMENT_LEVEL_UNSPECIFIED | 0 |  |
-| RESOURCE_REQUIREMENT_LEVEL_REQUIRED | 1 |  |
-| RESOURCE_REQUIREMENT_LEVEL_OPTIONAL | 2 |  |
-
-
-
-
-
-
-
-
-
-
 <a name="ar_v1_action_definition-proto"></a>
 <p align="right"><a href="#top">Top</a></p>
 
@@ -3210,6 +3537,8 @@ resource capability is unavailable.
 | properties | [common.v1.PropertyTemplate](#common-v1-PropertyTemplate) | repeated |  |
 | execution | [ExecutionContract](#ar-v1-ExecutionContract) |  |  |
 | resource_requirements | [resources.v1.ConsumerResourceRequirement](#resources-v1-ConsumerResourceRequirement) | repeated |  |
+| generation | [DefinitionGeneration](#ar-v1-DefinitionGeneration) |  | Whether an instance can be generated, as a presentation strategy role&#39;s default (cobotar/protocol#8). |
+| context_inputs | [ContextInput](#ar-v1-ContextInput) | repeated | The properties that take a context of the AR config, e.g. a task run ID, which generated content mirrors from the config&#39;s input slots. |
 
 
 
@@ -3481,267 +3810,6 @@ their consumer.
 
 
 
-
-
-
-
-
-
-
-
-
-
-<a name="ar_v1_input_slot-proto"></a>
-<p align="right"><a href="#top">Top</a></p>
-
-## ar/v1/input_slot.proto
-
-
-
-<a name="ar-v1-ARActorSelector"></a>
-
-### ARActorSelector
-ARActorSelector identifies the actor whose tasks are considered by a run
-selector.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| current_worker | [bool](#bool) |  | Use the worker authenticated in the current AR application session. Because scalar presence is represented by a non-default value here, this field must be true when selected. |
-| resource_slot_id | [string](#string) |  | Use the robot bound to another ROBOT input slot in the same AR config. The referenced slot must exist and have resource_type ROBOT; this cross-entity constraint must be checked by the application/backend. |
-
-
-
-
-
-
-<a name="ar-v1-ARInputSlotAddMessage"></a>
-
-### ARInputSlotAddMessage
-ARInputSlotAddMessage creates a new config-owned input slot.
-
-The source kind determines the generated property&#39;s value kind. If the source
-kind must change later, prefer delete &#43; recreate. A run selector is a mutable
-resolution policy and may be changed with ARInputSlotUpdateMessage.
-Resource slots are always required; context slots are always optional.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| config_id | [string](#string) |  | Owning AR config to attach the new slot to. |
-| name | [string](#string) |  |  |
-| icon | [string](#string) |  |  |
-| description | [string](#string) |  |  |
-| resource_type | [ARResourceSlotType](#ar-v1-ARResourceSlotType) |  | Use for slots that should be bound to a resource instance. |
-| context_type | [ARContextSlotType](#ar-v1-ARContextSlotType) |  | Use for slots that should be populated from runtime context. |
-| run_selector | [ARRunContextSelector](#ar-v1-ARRunContextSelector) |  | Required resolution policy for process, sequence, and task run context slots. |
-| explicit_requirements | [resources.v1.ResourceRequirement](#resources-v1-ResourceRequirement) | repeated | Initial author-authored resource constraints. |
-
-
-
-
-
-
-<a name="ar-v1-ARInputSlotDeleteMessage"></a>
-
-### ARInputSlotDeleteMessage
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| id | [string](#string) |  | Slot to delete. |
-
-
-
-
-
-
-<a name="ar-v1-ARInputSlotMessage"></a>
-
-### ARInputSlotMessage
-ARInputSlotMessage is the authoritative config-owned input slot entity for
-AR configs.
-
-The backend is expected to derive and manage generated_property_id from the
-slot identity and value kind. Users should not author or edit the generated
-property directly.
-
-Resource slots are mandatory and materialization fails if no compatible
-resource binding can satisfy them. Context slots are optional and leave their
-generated property empty when the requested context cannot be resolved.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| id | [string](#string) |  | Stable slot identifier used by configs and runtime resolution. |
-| config_id | [string](#string) |  | Owning AR config. |
-| name | [string](#string) |  |  |
-| icon | [string](#string) |  |  |
-| description | [string](#string) |  |  |
-| generated_property_id | [string](#string) |  | Server-managed property that should receive the resolved slot value at runtime. |
-| resource_type | [ARResourceSlotType](#ar-v1-ARResourceSlotType) |  | Selected when this slot expects a concrete resource binding. |
-| context_type | [ARContextSlotType](#ar-v1-ARContextSlotType) |  | Selected when this slot expects a runtime context value. |
-| run_selector | [ARRunContextSelector](#ar-v1-ARRunContextSelector) |  | Required resolution policy for process, sequence, and task run context slots. |
-| explicit_requirements | [resources.v1.ResourceRequirement](#resources-v1-ResourceRequirement) | repeated | Author-authored constraints in addition to requirements derived from consumers. |
-
-
-
-
-
-
-<a name="ar-v1-ARInputSlotMessages"></a>
-
-### ARInputSlotMessages
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| slots | [ARInputSlotMessage](#ar-v1-ARInputSlotMessage) | repeated | Config-owned input slots. |
-
-
-
-
-
-
-<a name="ar-v1-ARInputSlotUpdateMessage"></a>
-
-### ARInputSlotUpdateMessage
-ARInputSlotUpdateMessage updates the editable fields and resolution policy of
-an existing slot.
-
-The source kind and generated_property_id are intentionally not updated here.
-Those are structural and should be changed via recreate. The run selector may
-be updated because it changes resolution policy without changing value type.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| id | [string](#string) |  | Slot to update. |
-| name | [string](#string) |  |  |
-| icon | [string](#string) |  |  |
-| description | [string](#string) |  |  |
-| run_selector | [ARRunContextSelector](#ar-v1-ARRunContextSelector) |  | Optional replacement policy; valid only for an existing run-context slot. The backend must load the existing slot and verify that the selector matches its immutable context_type. |
-| explicit_requirements | [resources.v1.ResourceRequirements](#resources-v1-ResourceRequirements) |  | When present, replaces the explicit constraints of an existing resource slot. The backend must load the slot and enforce the same signal/asset-type compatibility rules as ARInputSlotMessage. |
-
-
-
-
-
-
-<a name="ar-v1-ARRunContextSelector"></a>
-
-### ARRunContextSelector
-ARRunContextSelector selects one of an actor&#39;s runs for the owning input
-slot:
-
-- TASK_RUN_ID returns the task the selection picks.
-- SEQUENCE_RUN_ID returns that task&#39;s immediate parent sequence.
-- PROCESS_RUN_ID returns a process run, chosen so it stays the same while
-  the actor works through it: the first ordered process run with a task the
-  selection could pick (for ASSIGNED, a task assigned to the actor that isn&#39;t
-  done; for ACTIONABLE, also a task the actor could take over), kept until it
-  is done or aborted. LAST_COMPLETED returns the most recently completed
-  process run with a task the actor completed, and NEXT_EXPECTED the process
-  run after the ASSIGNED one that has a task assigned to the actor.
-
-FIRST_IN_ERROR is intentionally limited to TASK_RUN_ID and is not projected
-to a parent sequence or process.
-
-If no run satisfies the policy, resolution produces no value and the
-context slot&#39;s generated property remains empty.
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| selection | [ARRunSelection](#ar-v1-ARRunSelection) |  | Policy used to choose the actor&#39;s run. |
-| actor | [ARActorSelector](#ar-v1-ARActorSelector) |  | Actor whose tasks are considered. |
-
-
-
-
-
-
-
-
-<a name="ar-v1-ARContextSlotType"></a>
-
-### ARContextSlotType
-
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| AR_CONTEXT_SLOT_TYPE_UNSPECIFIED | 0 | No runtime context selected. Invalid for stored or add-requested slots. |
-| AR_CONTEXT_SLOT_TYPE_LINE_ID | 1 | Slot resolves to the line containing the binding target, if known. |
-| AR_CONTEXT_SLOT_TYPE_CELL_ID | 2 | Slot resolves to the targeted cell or the parent cell of the targeted station. |
-| AR_CONTEXT_SLOT_TYPE_STATION_ID | 3 | Slot resolves to the targeted station. This may be empty for a cell-level binding when no station has been established by the runtime session. |
-| AR_CONTEXT_SLOT_TYPE_WORKER_ID | 4 | Slot resolves to the worker authenticated in the AR application session. |
-| AR_CONTEXT_SLOT_TYPE_PROCESS_RUN_ID | 5 | Slot resolves to a process run id selected by run_selector. |
-| AR_CONTEXT_SLOT_TYPE_SEQUENCE_RUN_ID | 6 | Slot resolves to a sequence run id selected by run_selector. |
-| AR_CONTEXT_SLOT_TYPE_TASK_RUN_ID | 7 | Slot resolves to a task run id selected by run_selector. |
-
-
-
-<a name="ar-v1-ARResourceSlotType"></a>
-
-### ARResourceSlotType
-
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| AR_RESOURCE_SLOT_TYPE_UNSPECIFIED | 0 | No resource kind selected. Invalid for stored or add-requested slots. |
-| AR_RESOURCE_SLOT_TYPE_ROBOT | 1 | Slot expects a concrete robot instance. |
-| AR_RESOURCE_SLOT_TYPE_ASSET | 2 | Slot expects a concrete asset instance. |
-
-
-
-<a name="ar-v1-ARRunSelection"></a>
-
-### ARRunSelection
-ARRunSelection defines which of an actor&#39;s tasks a run context slot follows.
-
-Candidate tasks are limited to ProcessRuns associated with the station or
-cell targeted by the resolved ARConfigBindingMessage. The backend assigns
-tasks to actors when a run is loaded and when actors become available, so
-most tasks are assigned to someone; an actor is a candidate for the tasks it
-could take over (TaskRun.candidate_actors). Tasks that cannot be assigned to
-or performed by the selected actor are excluded unless a policy explicitly
-selects historical or errored work.
-
-Unless a policy specifies otherwise, candidate ProcessRuns are ordered by:
-1. state precedence: IN_PROGRESS, READY, QUEUED
-2. initiated_at ascending
-3. id ascending
-
-Within each ProcessRun, task order follows ProcessRun.task_run_ids. The
-runtime must populate that list in canonical execution order. IDs provide a
-deterministic tie-breaker when a policy otherwise considers candidates
-equivalent.
-
-To summarize
-• ASSIGNED: the actor&#39;s own task, the one it&#39;s working on or can start now.
-• ACTIONABLE: like ASSIGNED, or else work the actor could take over now.
-• NEXT_EXPECTED: the actor&#39;s task after that, which may still be blocked.
-• LAST_COMPLETED: the actor&#39;s most recently completed task.
-• FIRST_IN_ERROR: the actor&#39;s failed task, which needs attention.
-
-Guidance for a worker usually follows ACTIONABLE, and guidance for a robot
-ASSIGNED; a robot actor can&#39;t use ACTIONABLE. Feedback that shows a task
-assigned to another actor should make that clear.
-
-| Name | Number | Description |
-| ---- | ------ | ----------- |
-| AR_RUN_SELECTION_UNSPECIFIED | 0 | No selection policy specified. Invalid for a stored run selector. |
-| AR_RUN_SELECTION_ACTIONABLE | 1 | Select what the actor can do now: the ASSIGNED task, or, when the actor has none, the first ordered READY task assigned to another actor or to none that the actor could take over (it is a feasible candidate, and the task can be reassigned).
-
-Not valid for a robot actor, whose work is decided by assignment. |
-| AR_RUN_SELECTION_ASSIGNED | 2 | Select the actor&#39;s own task: the first ordered task assigned to the actor that it is working on (IN_PROGRESS or SUSPENDED), or else the first ordered task assigned to it that it can start now (READY and can_do).
-
-The task stays selected while the actor works on it, and the actor&#39;s next task is selected once it is done. Tasks assigned to other actors are never selected. |
-| AR_RUN_SELECTION_NEXT_EXPECTED | 3 | Select the actor&#39;s next task after the ASSIGNED one: the first later ordered task assigned to the actor that isn&#39;t done, even if it can&#39;t start yet. Without an ASSIGNED task, the actor&#39;s first task that isn&#39;t done. |
-| AR_RUN_SELECTION_LAST_COMPLETED | 4 | Select the actor&#39;s completed task with the latest completed_at timestamp. Canonical execution order and then id are used as tie-breakers. |
-| AR_RUN_SELECTION_FIRST_IN_ERROR | 5 | Select the first ordered FAILED task associated with the actor (assigned to it, or with the actor as a candidate). This policy is valid only for TASK_RUN_ID. |
 
 
 
@@ -4085,48 +4153,12 @@ It will result in AUTHOR/AVAILABLE
 <a name="ar-v1-FeedbackType"></a>
 
 ### FeedbackType
-TODO:
-These types of feedback might not be possible to auto-generate without additional information
-FEEDBACK_TYPE_SNAP_GUIDES
-FEEDBACK_TYPE_CONTACT_SURFACE_HIGHLIGHT
-FEEDBACK_TYPE_TOLERANCE_ZONE
-FEEDBACK_TYPE_POSE_VALIDATOR
-Hence we might have to either skip them or figure out whether it is possible.
-
-Potentially add this in the future:
-enum FeedbackGenerationMode {
-FEEDBACK_GENERATION_MODE_UNSPECIFIED = 0;
-
-// Level 1: auto-generatable from existing model
-FEEDBACK_GENERATION_MODE_ALWAYS_AUTO = 1;
-
-// Level 2: auto-generatable with lightweight semantic hints
-FEEDBACK_GENERATION_MODE_AUTO_IF_SUPPORTED = 2;
-
-// Level 3: requires CAD feature analysis / not first version
-FEEDBACK_GENERATION_MODE_MANUAL_ONLY = 3;
-}
-Examples can be seen below:
-Feedback type               Recommended mode
-Target ghost                ALWAYS_AUTO
-Taget highlight             ALWAYS_AUTO
-Part highlight              ALWAYS_AUTO
-Tool highlight              ALWAYS_AUTO
-Instruction card            ALWAYS_AUTO
-Checklist                   ALWAYS_AUTO
-Overview/progress panel     ALWAYS_AUTO
-Exploded view               ALWAYS_AUTO
-Robot path                  ALWAYS_AUTO
-Robot silhouette            ALWAYS_AUTO
-message / icon / sound      ALWAYS_AUTO
-Snap guides                 AUTO_IF_SUPPORTED
-Tolerance zone              AUTO_IF_SUPPORTED
-Pose validator              AUTO_IF_SUPPORTED
-Contact surface highlight   AUTO_IF_SUPPORTED
-Torque confirmation         AUTO_IF_SUPPORTED
-Vision confirmation         AUTO_IF_SUPPORTED
-Custom image overlay        MANUAL_ONLY
-Custom training video       MANUAL_ONLY
+Whether a type can be generated, created without an author as a presentation strategy role&#39;s default, is said by
+its definitions&#39; `generation` (DefinitionGeneration, cobotar/protocol#8). Most process, resource, spatial and robot
+feedback is AUTO: it works from the config&#39;s context (a task, sequence or process run, a robot slot). Snap guides,
+tolerance zone, pose validator and torque confirmation are AUTO_WITH_TASK_DATA: they need data the task may carry
+(an insertion or approach offset, an orientation constraint, tool-feedback validation and a part&#39;s torque). Message,
+icon, highlight, zone, sound, ruler, vision confirmation and contact surface highlight are AUTHOR_ONLY.
 
 | Name | Number | Description |
 | ---- | ------ | ----------- |
@@ -4438,6 +4470,8 @@ Feature says what behavior/configuration the implementation exposes.
 | capabilities | [FeedbackCapability](#ar-v1-FeedbackCapability) | repeated | Assistance semantics |
 | execution | [ExecutionContract](#ar-v1-ExecutionContract) |  |  |
 | resource_requirements | [resources.v1.ConsumerResourceRequirement](#resources-v1-ConsumerResourceRequirement) | repeated |  |
+| generation | [DefinitionGeneration](#ar-v1-DefinitionGeneration) |  | Whether an instance can be generated, as a presentation strategy role&#39;s default (cobotar/protocol#8). |
+| context_inputs | [ContextInput](#ar-v1-ContextInput) | repeated | The properties that take a context of the AR config, e.g. a task run ID, which generated content mirrors from the config&#39;s input slots. |
 
 
 
@@ -4768,7 +4802,7 @@ performs that mapping for each ARConfig using the strategy.
 | required_semantics | [AssistanceSemantic](#ar-v1-AssistanceSemantic) | repeated | Assistance semantics that an implementation of this role must support.
 
 For Feedback, these are checked against FeedbackDefinition.capabilities. Action compatibility may initially also depend on ActionDefinition.type until semantic Action capabilities are introduced. |
-| default_feedback_definition_id | [string](#string) | optional | Default implementation created by reconciliation when the role has no compatible explicit binding. |
+| default_feedback_definition_id | [string](#string) | optional | Default implementation created by reconciliation when the role has no compatible explicit binding. It names an ACTIVE definition whose generation isn&#39;t AUTHOR_ONLY, and is created as DefinitionGeneration says: its context inputs mirror the config&#39;s input slots, a robot definition is linked to the config&#39;s robot slot, and a definition that needs a frame is anchored to `&lt;environment&gt;` (cobotar/protocol#8). |
 | default_action_definition_id | [string](#string) | optional |  |
 
 

@@ -157,7 +157,11 @@ type PresentationRole struct {
 	// semantic Action capabilities are introduced.
 	RequiredSemantics []AssistanceSemantic `protobuf:"varint,4,rep,packed,name=required_semantics,json=requiredSemantics,proto3,enum=ar.v1.AssistanceSemantic" json:"required_semantics,omitempty"`
 	// Default implementation created by reconciliation when the role has no
-	// compatible explicit binding.
+	// compatible explicit binding. It names an ACTIVE definition whose
+	// generation isn't AUTHOR_ONLY, and is created as DefinitionGeneration says:
+	// its context inputs mirror the config's input slots, a robot definition is
+	// linked to the config's robot slot, and a definition that needs a frame is
+	// anchored to `<environment>` (cobotar/protocol#8).
 	DefaultFeedbackDefinitionId *string `protobuf:"bytes,5,opt,name=default_feedback_definition_id,json=defaultFeedbackDefinitionId,proto3,oneof" json:"default_feedback_definition_id,omitempty"`
 	DefaultActionDefinitionId   *string `protobuf:"bytes,6,opt,name=default_action_definition_id,json=defaultActionDefinitionId,proto3,oneof" json:"default_action_definition_id,omitempty"`
 	unknownFields               protoimpl.UnknownFields
