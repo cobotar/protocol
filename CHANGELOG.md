@@ -61,6 +61,7 @@
 
 ### Changed
 
+- `ar.v1.FunctionType.FUNCTION_TYPE_CLOSEST_WORKABLE_TASK` is decided (cobotar/Authoring#21): the closest task run an actor (the device's worker by default) can work on, from its in-progress or suspended task runs, else its ready ones it can do, else (ACTIONABLE, the default) ready ones it could take over, measured from a reference location, or else from the actor (a worker's head, a robot's base), to the task's product target; a task without a product target doesn't count. It outputs the task run only; its task definition follows from it. Comments only; nothing changes on the wire. Stored data: unaffected.
 - Generated Python modules import other protocol modules through the
   `cobotar_protocol` namespace instead of creating top-level packages such as
   `common`, `product` and `runtime` (cobotar/protocol#33). The Python package

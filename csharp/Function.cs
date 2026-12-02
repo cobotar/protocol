@@ -143,7 +143,23 @@ namespace Messages.AR.V1 {
     /// </summary>
     [pbr::OriginalName("FUNCTION_TYPE_IS_PART_OF_TYPE")] IsPartOfType = 50,
     /// <summary>
-    /// Resolves the closest task that is currently workable.
+    /// Resolves the closest task run an actor can work on now (cobotar/Authoring#21). The actor is the function's
+    /// actor_id, or the worker wearing the device when it's empty. Its workable task runs come in groups, tried in
+    /// order as the context slots' run selections (ARRunSelection) order them:
+    ///  1. its IN_PROGRESS and SUSPENDED task runs;
+    ///  2. its READY task runs it can do (TaskRun.can_do);
+    ///  3. with selection ACTIONABLE (the default; not ASSIGNED), READY task runs of another actor or of none that it
+    ///     is a feasible candidate for and whose task may be reassigned. A robot actor doesn't take over tasks, so for
+    ///     it ACTIONABLE is ASSIGNED.
+    /// The result (task_run_id, found) is the task run of the first group that has one whose location is closest to
+    /// reference_location, or, when that's empty, to the actor: a worker's head (the device's camera), or a robot's
+    /// base frame; without a known reference there is no result, so a robot is never measured from the viewer. A task
+    /// run's location is its task's product target (TaskTarget.product), placed as Target highlight places it: its
+    /// local_target through the sequence frames and the process-run origin (process-local poses, cobotar/protocol#50).
+    /// A task without a product target (only a container or resource target) has no location and doesn't count, nor
+    /// does one whose target can't be placed yet. Only the active process runs of the station or cell the AR config is
+    /// bound to are searched, as for the context slots. The task definition follows from the task run, so the function
+    /// doesn't output it.
     /// </summary>
     [pbr::OriginalName("FUNCTION_TYPE_CLOSEST_WORKABLE_TASK")] ClosestWorkableTask = 51,
     /// <summary>
