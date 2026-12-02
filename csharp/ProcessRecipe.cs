@@ -83,19 +83,25 @@ namespace Messages.Process.V1 {
             "GAEgASgJQgy6SAlyBKDyBAHIAQFSCHJlY2lwZUlkEi0KC3NlcXVlbmNlX2lk",
             "GAIgASgJQgy6SAlyBKjyBAHIAQFSCnNlcXVlbmNlSWQSLAoPcmVjaXBlX3Jl",
             "dmlzaW9uGAMgASgESABSDnJlY2lwZVJldmlzaW9uiAEBQhIKEF9yZWNpcGVf",
-            "cmV2aXNpb24ipwEKEVJlbW92ZVRhc2tSZXF1ZXN0EikKCXJlY2lwZV9pZBgB",
-            "IAEoCUIMukgJcgSg8gQByAEBUghyZWNpcGVJZBIlCgd0YXNrX2lkGAIgASgJ",
-            "Qgy6SAlyBLDyBAHIAQFSBnRhc2tJZBIsCg9yZWNpcGVfcmV2aXNpb24YAyAB",
-            "KARIAFIOcmVjaXBlUmV2aXNpb26IAQFCEgoQX3JlY2lwZV9yZXZpc2lvbirV",
-            "AQoLUHJvY2Vzc1R5cGUSHAoYUFJPQ0VTU19UWVBFX1VOU1BFQ0lGSUVEEAAS",
-            "GQoVUFJPQ0VTU19UWVBFX0FTU0VNQkxZEAESHAoYUFJPQ0VTU19UWVBFX0RJ",
-            "U0FTU0VNQkxZEAISGwoXUFJPQ0VTU19UWVBFX0lOU1BFQ1RJT04QAxIaChZQ",
-            "Uk9DRVNTX1RZUEVfQ0hFQ0tMSVNUEAQSGAoUUFJPQ0VTU19UWVBFX0tJVFRJ",
-            "TkcQBRIcChhQUk9DRVNTX1RZUEVfTUFJTlRFTkFOQ0UQBkK0AQoOY29tLnBy",
-            "b2Nlc3MudjFCElByb2Nlc3NSZWNpcGVQcm90b1ABWjxnaXRodWIuY29tL2Nv",
-            "Ym90YXIvcHJvdG9jb2wvdjIvbWVzc2FnZXMvcHJvY2Vzcy92MTtwcm9jZXNz",
-            "djGiAgNQWFiqAhNNZXNzYWdlcy5Qcm9jZXNzLlYxygIKUHJvY2Vzc1xWMeIC",
-            "FlByb2Nlc3NcVjFcR1BCTWV0YWRhdGHqAgtQcm9jZXNzOjpWMWIGcHJvdG8z"));
+            "cmV2aXNpb24i6wEKD01vdmVUYXNrUmVxdWVzdBIpCglyZWNpcGVfaWQYASAB",
+            "KAlCDLpICXIEoPIEAcgBAVIIcmVjaXBlSWQSJQoHdGFza19pZBgCIAEoCUIM",
+            "ukgJcgSw8gQByAEBUgZ0YXNrSWQSRAoXZGVzdGluYXRpb25fc2VxdWVuY2Vf",
+            "aWQYAyABKAlCDLpICXIEqPIEAcgBAVIVZGVzdGluYXRpb25TZXF1ZW5jZUlk",
+            "EiwKD3JlY2lwZV9yZXZpc2lvbhgEIAEoBEgAUg5yZWNpcGVSZXZpc2lvbogB",
+            "AUISChBfcmVjaXBlX3JldmlzaW9uIqcBChFSZW1vdmVUYXNrUmVxdWVzdBIp",
+            "CglyZWNpcGVfaWQYASABKAlCDLpICXIEoPIEAcgBAVIIcmVjaXBlSWQSJQoH",
+            "dGFza19pZBgCIAEoCUIMukgJcgSw8gQByAEBUgZ0YXNrSWQSLAoPcmVjaXBl",
+            "X3JldmlzaW9uGAMgASgESABSDnJlY2lwZVJldmlzaW9uiAEBQhIKEF9yZWNp",
+            "cGVfcmV2aXNpb24q1QEKC1Byb2Nlc3NUeXBlEhwKGFBST0NFU1NfVFlQRV9V",
+            "TlNQRUNJRklFRBAAEhkKFVBST0NFU1NfVFlQRV9BU1NFTUJMWRABEhwKGFBS",
+            "T0NFU1NfVFlQRV9ESVNBU1NFTUJMWRACEhsKF1BST0NFU1NfVFlQRV9JTlNQ",
+            "RUNUSU9OEAMSGgoWUFJPQ0VTU19UWVBFX0NIRUNLTElTVBAEEhgKFFBST0NF",
+            "U1NfVFlQRV9LSVRUSU5HEAUSHAoYUFJPQ0VTU19UWVBFX01BSU5URU5BTkNF",
+            "EAZCtAEKDmNvbS5wcm9jZXNzLnYxQhJQcm9jZXNzUmVjaXBlUHJvdG9QAVo8",
+            "Z2l0aHViLmNvbS9jb2JvdGFyL3Byb3RvY29sL3YyL21lc3NhZ2VzL3Byb2Nl",
+            "c3MvdjE7cHJvY2Vzc3YxogIDUFhYqgITTWVzc2FnZXMuUHJvY2Vzcy5WMcoC",
+            "ClByb2Nlc3NcVjHiAhZQcm9jZXNzXFYxXEdQQk1ldGFkYXRh6gILUHJvY2Vz",
+            "czo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Buf.Validate.ValidateReflection.Descriptor, global::Messages.Common.V1.ExternalReferencesReflection.Descriptor, global::Messages.Process.V1.SequenceDefinitionReflection.Descriptor, global::Messages.Process.V1.TaskDefinitionReflection.Descriptor, global::Validation.V1.PredefinedStringRulesReflection.Descriptor, global::Messages.Variance.V1.VariantConditionReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Messages.Process.V1.ProcessType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -109,6 +115,7 @@ namespace Messages.Process.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.AddChildSequenceRequest), global::Messages.Process.V1.AddChildSequenceRequest.Parser, new[]{ "RecipeId", "SequenceId", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.RemoveSequenceRequest), global::Messages.Process.V1.RemoveSequenceRequest.Parser, new[]{ "RecipeId", "SequenceId", "TryKeepChildren", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.AddChildTaskRequest), global::Messages.Process.V1.AddChildTaskRequest.Parser, new[]{ "RecipeId", "SequenceId", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.MoveTaskRequest), global::Messages.Process.V1.MoveTaskRequest.Parser, new[]{ "RecipeId", "TaskId", "DestinationSequenceId", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.RemoveTaskRequest), global::Messages.Process.V1.RemoveTaskRequest.Parser, new[]{ "RecipeId", "TaskId", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null)
           }));
     }
@@ -3163,6 +3170,342 @@ namespace Messages.Process.V1 {
 
   }
 
+  /// <summary>
+  /// MoveTaskRequest moves an existing task from the sequence that currently
+  /// lists it in child_task_ids to destination_sequence_id. The backend applies
+  /// both sequence updates atomically and preserves the task definition and ID.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class MoveTaskRequest : pb::IMessage<MoveTaskRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<MoveTaskRequest> _parser = new pb::MessageParser<MoveTaskRequest>(() => new MoveTaskRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<MoveTaskRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Messages.Process.V1.ProcessRecipeReflection.Descriptor.MessageTypes[10]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public MoveTaskRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public MoveTaskRequest(MoveTaskRequest other) : this() {
+      _hasBits0 = other._hasBits0;
+      recipeId_ = other.recipeId_;
+      taskId_ = other.taskId_;
+      destinationSequenceId_ = other.destinationSequenceId_;
+      recipeRevision_ = other.recipeRevision_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public MoveTaskRequest Clone() {
+      return new MoveTaskRequest(this);
+    }
+
+    /// <summary>Field number for the "recipe_id" field.</summary>
+    public const int RecipeIdFieldNumber = 1;
+    private string recipeId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RecipeId {
+      get { return recipeId_; }
+      set {
+        recipeId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "task_id" field.</summary>
+    public const int TaskIdFieldNumber = 2;
+    private string taskId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string TaskId {
+      get { return taskId_; }
+      set {
+        taskId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "destination_sequence_id" field.</summary>
+    public const int DestinationSequenceIdFieldNumber = 3;
+    private string destinationSequenceId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string DestinationSequenceId {
+      get { return destinationSequenceId_; }
+      set {
+        destinationSequenceId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "recipe_revision" field.</summary>
+    public const int RecipeRevisionFieldNumber = 4;
+    private readonly static ulong RecipeRevisionDefaultValue = 0UL;
+
+    private ulong recipeRevision_;
+    /// <summary>
+    /// The revision of the recipe the request is based on. When set, the backend
+    /// refuses the request if the recipe has another revision, i.e. if its tree
+    /// changed since (cobotar/protocol#30).
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ulong RecipeRevision {
+      get { if ((_hasBits0 & 1) != 0) { return recipeRevision_; } else { return RecipeRevisionDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        recipeRevision_ = value;
+      }
+    }
+    /// <summary>Gets whether the "recipe_revision" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasRecipeRevision {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "recipe_revision" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearRecipeRevision() {
+      _hasBits0 &= ~1;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as MoveTaskRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(MoveTaskRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (RecipeId != other.RecipeId) return false;
+      if (TaskId != other.TaskId) return false;
+      if (DestinationSequenceId != other.DestinationSequenceId) return false;
+      if (RecipeRevision != other.RecipeRevision) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (RecipeId.Length != 0) hash ^= RecipeId.GetHashCode();
+      if (TaskId.Length != 0) hash ^= TaskId.GetHashCode();
+      if (DestinationSequenceId.Length != 0) hash ^= DestinationSequenceId.GetHashCode();
+      if (HasRecipeRevision) hash ^= RecipeRevision.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (RecipeId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(RecipeId);
+      }
+      if (TaskId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(TaskId);
+      }
+      if (DestinationSequenceId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(DestinationSequenceId);
+      }
+      if (HasRecipeRevision) {
+        output.WriteRawTag(32);
+        output.WriteUInt64(RecipeRevision);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (RecipeId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(RecipeId);
+      }
+      if (TaskId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(TaskId);
+      }
+      if (DestinationSequenceId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(DestinationSequenceId);
+      }
+      if (HasRecipeRevision) {
+        output.WriteRawTag(32);
+        output.WriteUInt64(RecipeRevision);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (RecipeId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RecipeId);
+      }
+      if (TaskId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(TaskId);
+      }
+      if (DestinationSequenceId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(DestinationSequenceId);
+      }
+      if (HasRecipeRevision) {
+        size += 1 + pb::CodedOutputStream.ComputeUInt64Size(RecipeRevision);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(MoveTaskRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.RecipeId.Length != 0) {
+        RecipeId = other.RecipeId;
+      }
+      if (other.TaskId.Length != 0) {
+        TaskId = other.TaskId;
+      }
+      if (other.DestinationSequenceId.Length != 0) {
+        DestinationSequenceId = other.DestinationSequenceId;
+      }
+      if (other.HasRecipeRevision) {
+        RecipeRevision = other.RecipeRevision;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            RecipeId = input.ReadString();
+            break;
+          }
+          case 18: {
+            TaskId = input.ReadString();
+            break;
+          }
+          case 26: {
+            DestinationSequenceId = input.ReadString();
+            break;
+          }
+          case 32: {
+            RecipeRevision = input.ReadUInt64();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            RecipeId = input.ReadString();
+            break;
+          }
+          case 18: {
+            TaskId = input.ReadString();
+            break;
+          }
+          case 26: {
+            DestinationSequenceId = input.ReadString();
+            break;
+          }
+          case 32: {
+            RecipeRevision = input.ReadUInt64();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class RemoveTaskRequest : pb::IMessage<RemoveTaskRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -3179,7 +3522,7 @@ namespace Messages.Process.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Messages.Process.V1.ProcessRecipeReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Messages.Process.V1.ProcessRecipeReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

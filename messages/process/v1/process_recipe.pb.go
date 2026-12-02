@@ -781,6 +781,80 @@ func (x *AddChildTaskRequest) GetRecipeRevision() uint64 {
 	return 0
 }
 
+// MoveTaskRequest moves an existing task from the sequence that currently
+// lists it in child_task_ids to destination_sequence_id. The backend applies
+// both sequence updates atomically and preserves the task definition and ID.
+type MoveTaskRequest struct {
+	state                 protoimpl.MessageState `protogen:"open.v1"`
+	RecipeId              string                 `protobuf:"bytes,1,opt,name=recipe_id,json=recipeId,proto3" json:"recipe_id,omitempty"`
+	TaskId                string                 `protobuf:"bytes,2,opt,name=task_id,json=taskId,proto3" json:"task_id,omitempty"`
+	DestinationSequenceId string                 `protobuf:"bytes,3,opt,name=destination_sequence_id,json=destinationSequenceId,proto3" json:"destination_sequence_id,omitempty"`
+	// The revision of the recipe the request is based on. When set, the backend
+	// refuses the request if the recipe has another revision, i.e. if its tree
+	// changed since (cobotar/protocol#30).
+	RecipeRevision *uint64 `protobuf:"varint,4,opt,name=recipe_revision,json=recipeRevision,proto3,oneof" json:"recipe_revision,omitempty"`
+	unknownFields  protoimpl.UnknownFields
+	sizeCache      protoimpl.SizeCache
+}
+
+func (x *MoveTaskRequest) Reset() {
+	*x = MoveTaskRequest{}
+	mi := &file_process_v1_process_recipe_proto_msgTypes[10]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *MoveTaskRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*MoveTaskRequest) ProtoMessage() {}
+
+func (x *MoveTaskRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_process_v1_process_recipe_proto_msgTypes[10]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use MoveTaskRequest.ProtoReflect.Descriptor instead.
+func (*MoveTaskRequest) Descriptor() ([]byte, []int) {
+	return file_process_v1_process_recipe_proto_rawDescGZIP(), []int{10}
+}
+
+func (x *MoveTaskRequest) GetRecipeId() string {
+	if x != nil {
+		return x.RecipeId
+	}
+	return ""
+}
+
+func (x *MoveTaskRequest) GetTaskId() string {
+	if x != nil {
+		return x.TaskId
+	}
+	return ""
+}
+
+func (x *MoveTaskRequest) GetDestinationSequenceId() string {
+	if x != nil {
+		return x.DestinationSequenceId
+	}
+	return ""
+}
+
+func (x *MoveTaskRequest) GetRecipeRevision() uint64 {
+	if x != nil && x.RecipeRevision != nil {
+		return *x.RecipeRevision
+	}
+	return 0
+}
+
 type RemoveTaskRequest struct {
 	state    protoimpl.MessageState `protogen:"open.v1"`
 	RecipeId string                 `protobuf:"bytes,1,opt,name=recipe_id,json=recipeId,proto3" json:"recipe_id,omitempty"`
@@ -795,7 +869,7 @@ type RemoveTaskRequest struct {
 
 func (x *RemoveTaskRequest) Reset() {
 	*x = RemoveTaskRequest{}
-	mi := &file_process_v1_process_recipe_proto_msgTypes[10]
+	mi := &file_process_v1_process_recipe_proto_msgTypes[11]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -807,7 +881,7 @@ func (x *RemoveTaskRequest) String() string {
 func (*RemoveTaskRequest) ProtoMessage() {}
 
 func (x *RemoveTaskRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_process_v1_process_recipe_proto_msgTypes[10]
+	mi := &file_process_v1_process_recipe_proto_msgTypes[11]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -820,7 +894,7 @@ func (x *RemoveTaskRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RemoveTaskRequest.ProtoReflect.Descriptor instead.
 func (*RemoveTaskRequest) Descriptor() ([]byte, []int) {
-	return file_process_v1_process_recipe_proto_rawDescGZIP(), []int{10}
+	return file_process_v1_process_recipe_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *RemoveTaskRequest) GetRecipeId() string {
@@ -904,6 +978,12 @@ const file_process_v1_process_recipe_proto_rawDesc = "" +
 	"\vsequence_id\x18\x02 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xa8\xf2\x04\x01R\n" +
 	"sequenceId\x12,\n" +
 	"\x0frecipe_revision\x18\x03 \x01(\x04H\x00R\x0erecipeRevision\x88\x01\x01B\x12\n" +
+	"\x10_recipe_revision\"\xeb\x01\n" +
+	"\x0fMoveTaskRequest\x12)\n" +
+	"\trecipe_id\x18\x01 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xa0\xf2\x04\x01R\brecipeId\x12%\n" +
+	"\atask_id\x18\x02 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xb0\xf2\x04\x01R\x06taskId\x12D\n" +
+	"\x17destination_sequence_id\x18\x03 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xa8\xf2\x04\x01R\x15destinationSequenceId\x12,\n" +
+	"\x0frecipe_revision\x18\x04 \x01(\x04H\x00R\x0erecipeRevision\x88\x01\x01B\x12\n" +
 	"\x10_recipe_revision\"\xa7\x01\n" +
 	"\x11RemoveTaskRequest\x12)\n" +
 	"\trecipe_id\x18\x01 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xa0\xf2\x04\x01R\brecipeId\x12%\n" +
@@ -934,7 +1014,7 @@ func file_process_v1_process_recipe_proto_rawDescGZIP() []byte {
 }
 
 var file_process_v1_process_recipe_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_process_v1_process_recipe_proto_msgTypes = make([]protoimpl.MessageInfo, 11)
+var file_process_v1_process_recipe_proto_msgTypes = make([]protoimpl.MessageInfo, 12)
 var file_process_v1_process_recipe_proto_goTypes = []any{
 	(ProcessType)(0),                 // 0: process.v1.ProcessType
 	(*RecipeApplicability)(nil),      // 1: process.v1.RecipeApplicability
@@ -947,24 +1027,25 @@ var file_process_v1_process_recipe_proto_goTypes = []any{
 	(*AddChildSequenceRequest)(nil),  // 8: process.v1.AddChildSequenceRequest
 	(*RemoveSequenceRequest)(nil),    // 9: process.v1.RemoveSequenceRequest
 	(*AddChildTaskRequest)(nil),      // 10: process.v1.AddChildTaskRequest
-	(*RemoveTaskRequest)(nil),        // 11: process.v1.RemoveTaskRequest
-	(*v1.VariantCondition)(nil),      // 12: variance.v1.VariantCondition
-	(*v11.ExternalReference)(nil),    // 13: common.v1.ExternalReference
-	(*SequenceDefinition)(nil),       // 14: process.v1.SequenceDefinition
-	(*TaskDefinition)(nil),           // 15: process.v1.TaskDefinition
+	(*MoveTaskRequest)(nil),          // 11: process.v1.MoveTaskRequest
+	(*RemoveTaskRequest)(nil),        // 12: process.v1.RemoveTaskRequest
+	(*v1.VariantCondition)(nil),      // 13: variance.v1.VariantCondition
+	(*v11.ExternalReference)(nil),    // 14: common.v1.ExternalReference
+	(*SequenceDefinition)(nil),       // 15: process.v1.SequenceDefinition
+	(*TaskDefinition)(nil),           // 16: process.v1.TaskDefinition
 }
 var file_process_v1_process_recipe_proto_depIdxs = []int32{
-	12, // 0: process.v1.RecipeApplicability.include:type_name -> variance.v1.VariantCondition
-	12, // 1: process.v1.RecipeApplicability.exclude:type_name -> variance.v1.VariantCondition
+	13, // 0: process.v1.RecipeApplicability.include:type_name -> variance.v1.VariantCondition
+	13, // 1: process.v1.RecipeApplicability.exclude:type_name -> variance.v1.VariantCondition
 	0,  // 2: process.v1.ProcessRecipe.type:type_name -> process.v1.ProcessType
 	1,  // 3: process.v1.ProcessRecipe.applicability:type_name -> process.v1.RecipeApplicability
-	13, // 4: process.v1.ProcessRecipe.external_references:type_name -> common.v1.ExternalReference
+	14, // 4: process.v1.ProcessRecipe.external_references:type_name -> common.v1.ExternalReference
 	2,  // 5: process.v1.ProcessRecipes.items:type_name -> process.v1.ProcessRecipe
 	2,  // 6: process.v1.CreateProcessRecipe.recipe:type_name -> process.v1.ProcessRecipe
-	14, // 7: process.v1.CreateProcessRecipe.sequences:type_name -> process.v1.SequenceDefinition
-	15, // 8: process.v1.CreateProcessRecipe.tasks:type_name -> process.v1.TaskDefinition
-	14, // 9: process.v1.UpdateSequenceDefinition.sequence:type_name -> process.v1.SequenceDefinition
-	15, // 10: process.v1.UpdateTaskDefinition.task:type_name -> process.v1.TaskDefinition
+	15, // 7: process.v1.CreateProcessRecipe.sequences:type_name -> process.v1.SequenceDefinition
+	16, // 8: process.v1.CreateProcessRecipe.tasks:type_name -> process.v1.TaskDefinition
+	15, // 9: process.v1.UpdateSequenceDefinition.sequence:type_name -> process.v1.SequenceDefinition
+	16, // 10: process.v1.UpdateTaskDefinition.task:type_name -> process.v1.TaskDefinition
 	11, // [11:11] is the sub-list for method output_type
 	11, // [11:11] is the sub-list for method input_type
 	11, // [11:11] is the sub-list for extension type_name
@@ -984,13 +1065,14 @@ func file_process_v1_process_recipe_proto_init() {
 	file_process_v1_process_recipe_proto_msgTypes[8].OneofWrappers = []any{}
 	file_process_v1_process_recipe_proto_msgTypes[9].OneofWrappers = []any{}
 	file_process_v1_process_recipe_proto_msgTypes[10].OneofWrappers = []any{}
+	file_process_v1_process_recipe_proto_msgTypes[11].OneofWrappers = []any{}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_process_v1_process_recipe_proto_rawDesc), len(file_process_v1_process_recipe_proto_rawDesc)),
 			NumEnums:      1,
-			NumMessages:   11,
+			NumMessages:   12,
 			NumExtensions: 0,
 			NumServices:   0,
 		},

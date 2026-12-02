@@ -442,6 +442,7 @@
     - [AddChildTaskRequest](#process-v1-AddChildTaskRequest)
     - [AddRootSequenceRequest](#process-v1-AddRootSequenceRequest)
     - [CreateProcessRecipe](#process-v1-CreateProcessRecipe)
+    - [MoveTaskRequest](#process-v1-MoveTaskRequest)
     - [ProcessRecipe](#process-v1-ProcessRecipe)
     - [ProcessRecipes](#process-v1-ProcessRecipes)
     - [RecipeApplicability](#process-v1-RecipeApplicability)
@@ -6710,6 +6711,26 @@ They should stay reusable across workcells and deployments.
 | recipe | [ProcessRecipe](#process-v1-ProcessRecipe) |  |  |
 | sequences | [SequenceDefinition](#process-v1-SequenceDefinition) | repeated |  |
 | tasks | [TaskDefinition](#process-v1-TaskDefinition) | repeated |  |
+
+
+
+
+
+
+<a name="process-v1-MoveTaskRequest"></a>
+
+### MoveTaskRequest
+MoveTaskRequest moves an existing task from the sequence that currently
+lists it in child_task_ids to destination_sequence_id. The backend applies
+both sequence updates atomically and preserves the task definition and ID.
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| recipe_id | [string](#string) |  |  |
+| task_id | [string](#string) |  |  |
+| destination_sequence_id | [string](#string) |  |  |
+| recipe_revision | [uint64](#uint64) | optional | The revision of the recipe the request is based on. When set, the backend refuses the request if the recipe has another revision, i.e. if its tree changed since (cobotar/protocol#30). |
 
 
 

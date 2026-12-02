@@ -120,6 +120,7 @@ export const subjectCatalog: readonly SubjectDefinition[] = [
   { id: "edit.process_recipe.add.root", pattern: "edit.process_recipe.add.root", family: "", entity: "", lifecycle: "active", conformance: "staged", interaction: "request_reply", payload: "", request: "process.v1.AddRootSequenceRequest", emptyRequest: false, successReply: "service.v1.Response", failureReply: "service.v1.Response", publishers: ["web_cobotar"], consumers: ["authoring"], trackingIssue: "cobotar/Authoring#64" },
   { id: "edit.process_recipe.add.sequence", pattern: "edit.process_recipe.add.sequence", family: "", entity: "", lifecycle: "active", conformance: "staged", interaction: "request_reply", payload: "", request: "process.v1.AddChildSequenceRequest", emptyRequest: false, successReply: "service.v1.Response", failureReply: "service.v1.Response", publishers: ["web_cobotar"], consumers: ["authoring"], trackingIssue: "cobotar/Authoring#64" },
   { id: "edit.process_recipe.add.task", pattern: "edit.process_recipe.add.task", family: "", entity: "", lifecycle: "active", conformance: "staged", interaction: "request_reply", payload: "", request: "process.v1.AddChildTaskRequest", emptyRequest: false, successReply: "service.v1.Response", failureReply: "service.v1.Response", publishers: ["web_cobotar"], consumers: ["authoring"], trackingIssue: "cobotar/Authoring#64" },
+  { id: "edit.process_recipe.move.task", pattern: "edit.process_recipe.move.task", family: "", entity: "", lifecycle: "active", conformance: "staged", interaction: "request_reply", payload: "", request: "process.v1.MoveTaskRequest", emptyRequest: false, successReply: "service.v1.Response", failureReply: "service.v1.Response", publishers: ["web_cobotar"], consumers: ["authoring"], trackingIssue: "cobotar/Authoring#118" },
   { id: "edit.process_recipe.remove.sequence", pattern: "edit.process_recipe.remove.sequence", family: "", entity: "", lifecycle: "active", conformance: "staged", interaction: "request_reply", payload: "", request: "process.v1.RemoveSequenceRequest", emptyRequest: false, successReply: "service.v1.Response", failureReply: "service.v1.Response", publishers: ["web_cobotar"], consumers: ["authoring"], trackingIssue: "cobotar/Authoring#64" },
   { id: "edit.process_recipe.remove.task", pattern: "edit.process_recipe.remove.task", family: "", entity: "", lifecycle: "active", conformance: "staged", interaction: "request_reply", payload: "", request: "process.v1.RemoveTaskRequest", emptyRequest: false, successReply: "service.v1.Response", failureReply: "service.v1.Response", publishers: ["web_cobotar"], consumers: ["authoring"], trackingIssue: "cobotar/Authoring#64" },
   { id: "edit.product.import", pattern: "edit.product.import", family: "", entity: "", lifecycle: "active", conformance: "staged", interaction: "request_reply", payload: "", request: "product.v1.ImportProduct", emptyRequest: false, successReply: "product.v1.ImportProductResult", failureReply: "service.v1.Response", publishers: ["fusion360_exporter"], consumers: ["authoring"], trackingIssue: "cobotar/Authoring#78" },
@@ -788,6 +789,11 @@ export const editProcessRecipeAddSequence = "edit.process_recipe.add.sequence"
  * @experimental lifecycle=active, conformance=staged; see cobotar/Authoring#64.
  */
 export const editProcessRecipeAddTask = "edit.process_recipe.add.task"
+
+/** Builds `edit.process_recipe.move.task`.
+ * @experimental lifecycle=active, conformance=staged; see cobotar/Authoring#118.
+ */
+export const editProcessRecipeMoveTask = "edit.process_recipe.move.task"
 
 /** Builds `edit.process_recipe.remove.sequence`.
  * @experimental lifecycle=active, conformance=staged; see cobotar/Authoring#64.

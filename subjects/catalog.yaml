@@ -664,6 +664,20 @@ routes:
     publishers: [web_cobotar]
     consumers: [authoring]
 
+  - id: edit.process_recipe.move.task
+    pattern: edit.process_recipe.move.task
+    lifecycle: active
+    conformance:
+      mode: staged
+      tracking_issue: cobotar/Authoring#118
+    interaction: request_reply
+    request: process.v1.MoveTaskRequest
+    replies:
+      success: service.v1.Response
+      failure: service.v1.Response
+    publishers: [web_cobotar]
+    consumers: [authoring]
+
   - id: edit.process_recipe.remove.task
     pattern: edit.process_recipe.remove.task
     lifecycle: active

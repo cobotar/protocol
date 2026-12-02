@@ -68,6 +68,7 @@ Route families expand into concrete, message-aware catalog entries. Generic help
 | `edit.process_recipe.add.root` | `edit.process_recipe.add.root` | — | active | staged | process.v1.AddRootSequenceRequest → service.v1.Response / service.v1.Response | web_cobotar | authoring |
 | `edit.process_recipe.add.sequence` | `edit.process_recipe.add.sequence` | — | active | staged | process.v1.AddChildSequenceRequest → service.v1.Response / service.v1.Response | web_cobotar | authoring |
 | `edit.process_recipe.add.task` | `edit.process_recipe.add.task` | — | active | staged | process.v1.AddChildTaskRequest → service.v1.Response / service.v1.Response | web_cobotar | authoring |
+| `edit.process_recipe.move.task` | `edit.process_recipe.move.task` | — | active | staged | process.v1.MoveTaskRequest → service.v1.Response / service.v1.Response | web_cobotar | authoring |
 | `edit.process_recipe.remove.sequence` | `edit.process_recipe.remove.sequence` | — | active | staged | process.v1.RemoveSequenceRequest → service.v1.Response / service.v1.Response | web_cobotar | authoring |
 | `edit.process_recipe.remove.task` | `edit.process_recipe.remove.task` | — | active | staged | process.v1.RemoveTaskRequest → service.v1.Response / service.v1.Response | web_cobotar | authoring |
 | `edit.product.import` | `edit.product.import` | — | active | staged | product.v1.ImportProduct → product.v1.ImportProductResult / service.v1.Response | fusion360_exporter | authoring |

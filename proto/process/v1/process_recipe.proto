@@ -177,6 +177,28 @@ message AddChildTaskRequest {
   optional uint64 recipe_revision = 3;
 }
 
+// MoveTaskRequest moves an existing task from the sequence that currently
+// lists it in child_task_ids to destination_sequence_id. The backend applies
+// both sequence updates atomically and preserves the task definition and ID.
+message MoveTaskRequest {
+  string recipe_id = 1 [
+    (buf.validate.field).required = true,
+    (buf.validate.field).string.(validation.v1.process_recipe_id_component) = true
+  ];
+  string task_id = 2 [
+    (buf.validate.field).required = true,
+    (buf.validate.field).string.(validation.v1.task_definition_id_component) = true
+  ];
+  string destination_sequence_id = 3 [
+    (buf.validate.field).required = true,
+    (buf.validate.field).string.(validation.v1.sequence_definition_id_component) = true
+  ];
+  // The revision of the recipe the request is based on. When set, the backend
+  // refuses the request if the recipe has another revision, i.e. if its tree
+  // changed since (cobotar/protocol#30).
+  optional uint64 recipe_revision = 4;
+}
+
 message RemoveTaskRequest {
   string recipe_id = 1 [
     (buf.validate.field).required = true,
