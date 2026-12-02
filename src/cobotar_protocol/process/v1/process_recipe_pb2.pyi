@@ -141,16 +141,18 @@ class AddChildTaskRequest(_message.Message):
     def __init__(self, recipe_id: _Optional[str] = ..., sequence_id: _Optional[str] = ..., recipe_revision: _Optional[int] = ...) -> None: ...
 
 class MoveTaskRequest(_message.Message):
-    __slots__ = ("recipe_id", "task_id", "destination_sequence_id", "recipe_revision")
+    __slots__ = ("recipe_id", "task_id", "destination_sequence_id", "recipe_revision", "task")
     RECIPE_ID_FIELD_NUMBER: _ClassVar[int]
     TASK_ID_FIELD_NUMBER: _ClassVar[int]
     DESTINATION_SEQUENCE_ID_FIELD_NUMBER: _ClassVar[int]
     RECIPE_REVISION_FIELD_NUMBER: _ClassVar[int]
+    TASK_FIELD_NUMBER: _ClassVar[int]
     recipe_id: str
     task_id: str
     destination_sequence_id: str
     recipe_revision: int
-    def __init__(self, recipe_id: _Optional[str] = ..., task_id: _Optional[str] = ..., destination_sequence_id: _Optional[str] = ..., recipe_revision: _Optional[int] = ...) -> None: ...
+    task: _task_definition_pb2.TaskDefinition
+    def __init__(self, recipe_id: _Optional[str] = ..., task_id: _Optional[str] = ..., destination_sequence_id: _Optional[str] = ..., recipe_revision: _Optional[int] = ..., task: _Optional[_Union[_task_definition_pb2.TaskDefinition, _Mapping]] = ...) -> None: ...
 
 class RemoveTaskRequest(_message.Message):
     __slots__ = ("recipe_id", "task_id", "recipe_revision")

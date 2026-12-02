@@ -6722,7 +6722,8 @@ They should stay reusable across workcells and deployments.
 ### MoveTaskRequest
 MoveTaskRequest moves an existing task from the sequence that currently
 lists it in child_task_ids to destination_sequence_id. The backend applies
-both sequence updates atomically and preserves the task definition and ID.
+both sequence updates and the optional task edit atomically, and validates
+the resulting recipe tree before committing it.
 
 
 | Field | Type | Label | Description |
@@ -6731,6 +6732,7 @@ both sequence updates atomically and preserves the task definition and ID.
 | task_id | [string](#string) |  |  |
 | destination_sequence_id | [string](#string) |  |  |
 | recipe_revision | [uint64](#uint64) | optional | The revision of the recipe the request is based on. When set, the backend refuses the request if the recipe has another revision, i.e. if its tree changed since (cobotar/protocol#30). |
+| task | [TaskDefinition](#process-v1-TaskDefinition) |  | The task as it should be stored after the move. Omit it to preserve the existing task definition. When present, its id must equal task_id. |
 
 
 

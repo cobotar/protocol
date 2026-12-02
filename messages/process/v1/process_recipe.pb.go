@@ -783,7 +783,8 @@ func (x *AddChildTaskRequest) GetRecipeRevision() uint64 {
 
 // MoveTaskRequest moves an existing task from the sequence that currently
 // lists it in child_task_ids to destination_sequence_id. The backend applies
-// both sequence updates atomically and preserves the task definition and ID.
+// both sequence updates and the optional task edit atomically, and validates
+// the resulting recipe tree before committing it.
 type MoveTaskRequest struct {
 	state                 protoimpl.MessageState `protogen:"open.v1"`
 	RecipeId              string                 `protobuf:"bytes,1,opt,name=recipe_id,json=recipeId,proto3" json:"recipe_id,omitempty"`
@@ -793,8 +794,11 @@ type MoveTaskRequest struct {
 	// refuses the request if the recipe has another revision, i.e. if its tree
 	// changed since (cobotar/protocol#30).
 	RecipeRevision *uint64 `protobuf:"varint,4,opt,name=recipe_revision,json=recipeRevision,proto3,oneof" json:"recipe_revision,omitempty"`
-	unknownFields  protoimpl.UnknownFields
-	sizeCache      protoimpl.SizeCache
+	// The task as it should be stored after the move. Omit it to preserve the
+	// existing task definition. When present, its id must equal task_id.
+	Task          *TaskDefinition `protobuf:"bytes,5,opt,name=task,proto3" json:"task,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
 }
 
 func (x *MoveTaskRequest) Reset() {
@@ -853,6 +857,13 @@ func (x *MoveTaskRequest) GetRecipeRevision() uint64 {
 		return *x.RecipeRevision
 	}
 	return 0
+}
+
+func (x *MoveTaskRequest) GetTask() *TaskDefinition {
+	if x != nil {
+		return x.Task
+	}
+	return nil
 }
 
 type RemoveTaskRequest struct {
@@ -978,12 +989,14 @@ const file_process_v1_process_recipe_proto_rawDesc = "" +
 	"\vsequence_id\x18\x02 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xa8\xf2\x04\x01R\n" +
 	"sequenceId\x12,\n" +
 	"\x0frecipe_revision\x18\x03 \x01(\x04H\x00R\x0erecipeRevision\x88\x01\x01B\x12\n" +
-	"\x10_recipe_revision\"\xeb\x01\n" +
+	"\x10_recipe_revision\"\x8a\x03\n" +
 	"\x0fMoveTaskRequest\x12)\n" +
 	"\trecipe_id\x18\x01 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xa0\xf2\x04\x01R\brecipeId\x12%\n" +
 	"\atask_id\x18\x02 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xb0\xf2\x04\x01R\x06taskId\x12D\n" +
 	"\x17destination_sequence_id\x18\x03 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xa8\xf2\x04\x01R\x15destinationSequenceId\x12,\n" +
-	"\x0frecipe_revision\x18\x04 \x01(\x04H\x00R\x0erecipeRevision\x88\x01\x01B\x12\n" +
+	"\x0frecipe_revision\x18\x04 \x01(\x04H\x00R\x0erecipeRevision\x88\x01\x01\x12.\n" +
+	"\x04task\x18\x05 \x01(\v2\x1a.process.v1.TaskDefinitionR\x04task:m\xbaHj\x1ah\n" +
+	"\x19move_task_request.task.id\x12\x1atask.id must match task_id\x1a/!has(this.task) || this.task.id == this.task_idB\x12\n" +
 	"\x10_recipe_revision\"\xa7\x01\n" +
 	"\x11RemoveTaskRequest\x12)\n" +
 	"\trecipe_id\x18\x01 \x01(\tB\f\xbaH\t\xc8\x01\x01r\x04\xa0\xf2\x04\x01R\brecipeId\x12%\n" +
@@ -1046,11 +1059,12 @@ var file_process_v1_process_recipe_proto_depIdxs = []int32{
 	16, // 8: process.v1.CreateProcessRecipe.tasks:type_name -> process.v1.TaskDefinition
 	15, // 9: process.v1.UpdateSequenceDefinition.sequence:type_name -> process.v1.SequenceDefinition
 	16, // 10: process.v1.UpdateTaskDefinition.task:type_name -> process.v1.TaskDefinition
-	11, // [11:11] is the sub-list for method output_type
-	11, // [11:11] is the sub-list for method input_type
-	11, // [11:11] is the sub-list for extension type_name
-	11, // [11:11] is the sub-list for extension extendee
-	0,  // [0:11] is the sub-list for field type_name
+	16, // 11: process.v1.MoveTaskRequest.task:type_name -> process.v1.TaskDefinition
+	12, // [12:12] is the sub-list for method output_type
+	12, // [12:12] is the sub-list for method input_type
+	12, // [12:12] is the sub-list for extension type_name
+	12, // [12:12] is the sub-list for extension extendee
+	0,  // [0:12] is the sub-list for field type_name
 }
 
 func init() { file_process_v1_process_recipe_proto_init() }

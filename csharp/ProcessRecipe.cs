@@ -83,25 +83,28 @@ namespace Messages.Process.V1 {
             "GAEgASgJQgy6SAlyBKDyBAHIAQFSCHJlY2lwZUlkEi0KC3NlcXVlbmNlX2lk",
             "GAIgASgJQgy6SAlyBKjyBAHIAQFSCnNlcXVlbmNlSWQSLAoPcmVjaXBlX3Jl",
             "dmlzaW9uGAMgASgESABSDnJlY2lwZVJldmlzaW9uiAEBQhIKEF9yZWNpcGVf",
-            "cmV2aXNpb24i6wEKD01vdmVUYXNrUmVxdWVzdBIpCglyZWNpcGVfaWQYASAB",
+            "cmV2aXNpb24iigMKD01vdmVUYXNrUmVxdWVzdBIpCglyZWNpcGVfaWQYASAB",
             "KAlCDLpICXIEoPIEAcgBAVIIcmVjaXBlSWQSJQoHdGFza19pZBgCIAEoCUIM",
             "ukgJcgSw8gQByAEBUgZ0YXNrSWQSRAoXZGVzdGluYXRpb25fc2VxdWVuY2Vf",
             "aWQYAyABKAlCDLpICXIEqPIEAcgBAVIVZGVzdGluYXRpb25TZXF1ZW5jZUlk",
             "EiwKD3JlY2lwZV9yZXZpc2lvbhgEIAEoBEgAUg5yZWNpcGVSZXZpc2lvbogB",
-            "AUISChBfcmVjaXBlX3JldmlzaW9uIqcBChFSZW1vdmVUYXNrUmVxdWVzdBIp",
-            "CglyZWNpcGVfaWQYASABKAlCDLpICXIEoPIEAcgBAVIIcmVjaXBlSWQSJQoH",
-            "dGFza19pZBgCIAEoCUIMukgJcgSw8gQByAEBUgZ0YXNrSWQSLAoPcmVjaXBl",
-            "X3JldmlzaW9uGAMgASgESABSDnJlY2lwZVJldmlzaW9uiAEBQhIKEF9yZWNp",
-            "cGVfcmV2aXNpb24q1QEKC1Byb2Nlc3NUeXBlEhwKGFBST0NFU1NfVFlQRV9V",
-            "TlNQRUNJRklFRBAAEhkKFVBST0NFU1NfVFlQRV9BU1NFTUJMWRABEhwKGFBS",
-            "T0NFU1NfVFlQRV9ESVNBU1NFTUJMWRACEhsKF1BST0NFU1NfVFlQRV9JTlNQ",
-            "RUNUSU9OEAMSGgoWUFJPQ0VTU19UWVBFX0NIRUNLTElTVBAEEhgKFFBST0NF",
-            "U1NfVFlQRV9LSVRUSU5HEAUSHAoYUFJPQ0VTU19UWVBFX01BSU5URU5BTkNF",
-            "EAZCtAEKDmNvbS5wcm9jZXNzLnYxQhJQcm9jZXNzUmVjaXBlUHJvdG9QAVo8",
-            "Z2l0aHViLmNvbS9jb2JvdGFyL3Byb3RvY29sL3YyL21lc3NhZ2VzL3Byb2Nl",
-            "c3MvdjE7cHJvY2Vzc3YxogIDUFhYqgITTWVzc2FnZXMuUHJvY2Vzcy5WMcoC",
-            "ClByb2Nlc3NcVjHiAhZQcm9jZXNzXFYxXEdQQk1ldGFkYXRh6gILUHJvY2Vz",
-            "czo6VjFiBnByb3RvMw=="));
+            "ARIuCgR0YXNrGAUgASgLMhoucHJvY2Vzcy52MS5UYXNrRGVmaW5pdGlvblIE",
+            "dGFzazptukhqGmgKGW1vdmVfdGFza19yZXF1ZXN0LnRhc2suaWQSGnRhc2su",
+            "aWQgbXVzdCBtYXRjaCB0YXNrX2lkGi8haGFzKHRoaXMudGFzaykgfHwgdGhp",
+            "cy50YXNrLmlkID09IHRoaXMudGFza19pZEISChBfcmVjaXBlX3JldmlzaW9u",
+            "IqcBChFSZW1vdmVUYXNrUmVxdWVzdBIpCglyZWNpcGVfaWQYASABKAlCDLpI",
+            "CXIEoPIEAcgBAVIIcmVjaXBlSWQSJQoHdGFza19pZBgCIAEoCUIMukgJcgSw",
+            "8gQByAEBUgZ0YXNrSWQSLAoPcmVjaXBlX3JldmlzaW9uGAMgASgESABSDnJl",
+            "Y2lwZVJldmlzaW9uiAEBQhIKEF9yZWNpcGVfcmV2aXNpb24q1QEKC1Byb2Nl",
+            "c3NUeXBlEhwKGFBST0NFU1NfVFlQRV9VTlNQRUNJRklFRBAAEhkKFVBST0NF",
+            "U1NfVFlQRV9BU1NFTUJMWRABEhwKGFBST0NFU1NfVFlQRV9ESVNBU1NFTUJM",
+            "WRACEhsKF1BST0NFU1NfVFlQRV9JTlNQRUNUSU9OEAMSGgoWUFJPQ0VTU19U",
+            "WVBFX0NIRUNLTElTVBAEEhgKFFBST0NFU1NfVFlQRV9LSVRUSU5HEAUSHAoY",
+            "UFJPQ0VTU19UWVBFX01BSU5URU5BTkNFEAZCtAEKDmNvbS5wcm9jZXNzLnYx",
+            "QhJQcm9jZXNzUmVjaXBlUHJvdG9QAVo8Z2l0aHViLmNvbS9jb2JvdGFyL3By",
+            "b3RvY29sL3YyL21lc3NhZ2VzL3Byb2Nlc3MvdjE7cHJvY2Vzc3YxogIDUFhY",
+            "qgITTWVzc2FnZXMuUHJvY2Vzcy5WMcoCClByb2Nlc3NcVjHiAhZQcm9jZXNz",
+            "XFYxXEdQQk1ldGFkYXRh6gILUHJvY2Vzczo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Buf.Validate.ValidateReflection.Descriptor, global::Messages.Common.V1.ExternalReferencesReflection.Descriptor, global::Messages.Process.V1.SequenceDefinitionReflection.Descriptor, global::Messages.Process.V1.TaskDefinitionReflection.Descriptor, global::Validation.V1.PredefinedStringRulesReflection.Descriptor, global::Messages.Variance.V1.VariantConditionReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Messages.Process.V1.ProcessType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -115,7 +118,7 @@ namespace Messages.Process.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.AddChildSequenceRequest), global::Messages.Process.V1.AddChildSequenceRequest.Parser, new[]{ "RecipeId", "SequenceId", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.RemoveSequenceRequest), global::Messages.Process.V1.RemoveSequenceRequest.Parser, new[]{ "RecipeId", "SequenceId", "TryKeepChildren", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.AddChildTaskRequest), global::Messages.Process.V1.AddChildTaskRequest.Parser, new[]{ "RecipeId", "SequenceId", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.MoveTaskRequest), global::Messages.Process.V1.MoveTaskRequest.Parser, new[]{ "RecipeId", "TaskId", "DestinationSequenceId", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.MoveTaskRequest), global::Messages.Process.V1.MoveTaskRequest.Parser, new[]{ "RecipeId", "TaskId", "DestinationSequenceId", "RecipeRevision", "Task" }, new[]{ "RecipeRevision" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Messages.Process.V1.RemoveTaskRequest), global::Messages.Process.V1.RemoveTaskRequest.Parser, new[]{ "RecipeId", "TaskId", "RecipeRevision" }, new[]{ "RecipeRevision" }, null, null, null)
           }));
     }
@@ -3173,7 +3176,8 @@ namespace Messages.Process.V1 {
   /// <summary>
   /// MoveTaskRequest moves an existing task from the sequence that currently
   /// lists it in child_task_ids to destination_sequence_id. The backend applies
-  /// both sequence updates atomically and preserves the task definition and ID.
+  /// both sequence updates and the optional task edit atomically, and validates
+  /// the resulting recipe tree before committing it.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class MoveTaskRequest : pb::IMessage<MoveTaskRequest>
@@ -3216,6 +3220,7 @@ namespace Messages.Process.V1 {
       taskId_ = other.taskId_;
       destinationSequenceId_ = other.destinationSequenceId_;
       recipeRevision_ = other.recipeRevision_;
+      task_ = other.task_ != null ? other.task_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3293,6 +3298,22 @@ namespace Messages.Process.V1 {
       _hasBits0 &= ~1;
     }
 
+    /// <summary>Field number for the "task" field.</summary>
+    public const int TaskFieldNumber = 5;
+    private global::Messages.Process.V1.TaskDefinition task_;
+    /// <summary>
+    /// The task as it should be stored after the move. Omit it to preserve the
+    /// existing task definition. When present, its id must equal task_id.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Messages.Process.V1.TaskDefinition Task {
+      get { return task_; }
+      set {
+        task_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -3312,6 +3333,7 @@ namespace Messages.Process.V1 {
       if (TaskId != other.TaskId) return false;
       if (DestinationSequenceId != other.DestinationSequenceId) return false;
       if (RecipeRevision != other.RecipeRevision) return false;
+      if (!object.Equals(Task, other.Task)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3323,6 +3345,7 @@ namespace Messages.Process.V1 {
       if (TaskId.Length != 0) hash ^= TaskId.GetHashCode();
       if (DestinationSequenceId.Length != 0) hash ^= DestinationSequenceId.GetHashCode();
       if (HasRecipeRevision) hash ^= RecipeRevision.GetHashCode();
+      if (task_ != null) hash ^= Task.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3357,6 +3380,10 @@ namespace Messages.Process.V1 {
         output.WriteRawTag(32);
         output.WriteUInt64(RecipeRevision);
       }
+      if (task_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(Task);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3383,6 +3410,10 @@ namespace Messages.Process.V1 {
         output.WriteRawTag(32);
         output.WriteUInt64(RecipeRevision);
       }
+      if (task_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(Task);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3404,6 +3435,9 @@ namespace Messages.Process.V1 {
       }
       if (HasRecipeRevision) {
         size += 1 + pb::CodedOutputStream.ComputeUInt64Size(RecipeRevision);
+      }
+      if (task_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Task);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -3428,6 +3462,12 @@ namespace Messages.Process.V1 {
       }
       if (other.HasRecipeRevision) {
         RecipeRevision = other.RecipeRevision;
+      }
+      if (other.task_ != null) {
+        if (task_ == null) {
+          Task = new global::Messages.Process.V1.TaskDefinition();
+        }
+        Task.MergeFrom(other.Task);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -3464,6 +3504,13 @@ namespace Messages.Process.V1 {
             RecipeRevision = input.ReadUInt64();
             break;
           }
+          case 42: {
+            if (task_ == null) {
+              Task = new global::Messages.Process.V1.TaskDefinition();
+            }
+            input.ReadMessage(Task);
+            break;
+          }
         }
       }
     #endif
@@ -3497,6 +3544,13 @@ namespace Messages.Process.V1 {
           }
           case 32: {
             RecipeRevision = input.ReadUInt64();
+            break;
+          }
+          case 42: {
+            if (task_ == null) {
+              Task = new global::Messages.Process.V1.TaskDefinition();
+            }
+            input.ReadMessage(Task);
             break;
           }
         }
