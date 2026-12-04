@@ -61,6 +61,7 @@
 
 ### Changed
 
+- `ar.v1.FeedbackType.FEEDBACK_TYPE_CONSUMABLE_INDICATOR` is decided (cobotar/Authoring#117): it shows how much is left of a part instance (a reel, a bag, a box), bound like Part highlight to a part instance or to a task run's first candidate part instance with a known location, and placed where that instance is. It shows `product.v1.PartInstance.quantity` in the instance's unit, and computes no consumption. There's no quantity property type: the amount is a double and the unit an output read from the instance. Comments only; nothing changes on the wire. Stored data: unaffected.
 - `ar.v1.FunctionType.FUNCTION_TYPE_CLOSEST_WORKABLE_TASK` is decided (cobotar/Authoring#21): the closest task run an actor (the device's worker by default) can work on, from its in-progress or suspended task runs, else its ready ones it can do, else (ACTIONABLE, the default) ready ones it could take over, measured from a reference location, or else from the actor (a worker's head, a robot's base), to the task's product target; a task without a product target doesn't count. It outputs the task run only; its task definition follows from it. Comments only; nothing changes on the wire. Stored data: unaffected.
 - Generated Python modules import other protocol modules through the
   `cobotar_protocol` namespace instead of creating top-level packages such as
