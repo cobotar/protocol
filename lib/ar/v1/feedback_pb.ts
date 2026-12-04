@@ -272,7 +272,14 @@ export enum FeedbackType {
   TOOL_HIGHLIGHT = 31,
 
   /**
-   * Shows consumable level or remaining amount.
+   * Shows how much is left of a part instance, such as a reel, a bag or a box (cobotar/Authoring#117). Its subject is
+   * Part highlight's: the part instance in `part_instance_id`, or, when `task_run_id` is set, which takes precedence,
+   * the first of the task run's candidate part instances that has a known location. It's placed where that instance
+   * is, without a frame. It shows the instance's quantity (product.v1.PartInstance.quantity) and doesn't compute
+   * consumption: whoever uses material updates the instance. Amounts are in the instance's unit, which it outputs
+   * (`unit`) with `remaining_amount`; `quantity_known` is false without a subject or without a quantity, so a remaining
+   * amount of 0 then means unknown rather than empty, and `low` is true when the quantity is known and at or below
+   * `low_threshold`.
    *
    * @generated from enum value: FEEDBACK_TYPE_CONSUMABLE_INDICATOR = 32;
    */
